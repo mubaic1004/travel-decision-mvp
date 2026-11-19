@@ -1,0 +1,208 @@
+{
+ "push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-incline-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-standing-fly": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "pull-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-one-arm-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-bent-over-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-bent-over-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-lat-pulldown": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-seated-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-standing-overhead-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-lateral-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-rear-fly": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-seated-overhead-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-seated-rear-lateral-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-shoulder-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-biceps-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-hammer-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-seated-triceps-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-alternating-biceps-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-triceps-pushdown": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "close-grip-push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dead-bug": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "air-bike": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "reverse-crunch": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "russian-twist": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "front-plank-with-twist": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-kneeling-crunch": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "walking-lunge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "split-squats": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-goblet-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-full-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-romanian-deadlift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-standing-calf-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "low-glute-bridge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-glute-bridge": [
+  "仰卧，杠铃压在髋部",
+  "臀部发力顶到最高"
+ ],
+ "dumbbell-romanian-deadlift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-kneeling-hip-thrust": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-swing": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "burpee": [
+  "站立",
+  "下蹲撑地",
+  "跳成平板",
+  "俯卧撑",
+  "收腿回蹲",
+  "向上跳"
+ ],
+ "bear-crawl": [
+  "四点支撑，膝盖离地",
+  "对侧手脚向前",
+  "换另一侧"
+ ],
+ "mountain-climber": [
+  "高位平板",
+  "一侧膝盖收向胸口",
+  "换另一侧"
+ ],
+ "dumbbell-burpee": [
+  "持铃站立",
+  "下蹲放铃",
+  "跳成平板",
+  "俯卧撑",
+  "收腿回蹲",
+  "持铃站起"
+ ],
+ "barbell-clean-and-press": [
+  "准备",
+  "发力拉起",
+  "翻到肩前",
+  "推过头顶"
+ ],
+ "kettlebell-one-arm-clean-and-jerk": [
+  "准备",
+  "拉起壶铃",
+  "翻到肩前",
+  "推过头顶"
+ ]
+}

@@ -1,26 +1,29 @@
 """
-Turn each exercise GIF into two clean key-pose stills: ① start and ② end.
+Turn each exercise GIF into a few clean key-pose stills.
 
-Why: the GIFs are 8-frame loops whose in-between frames were rendered
+Why: the GIFs are short loops whose in-between frames were rendered
 independently, so the figure jumps around (ground line moves, body shifts
-sideways). People read that as teleporting, not as a movement. Two stable
-key poses crossfaded slowly in the browser read much better, and are a
-fraction of the size.
+sideways) and the key in-between phases flash by in 120ms. People read that
+as teleporting. Stable key poses crossfaded slowly in the browser, each with
+a label, read much better, and are a fraction of the size.
+
+Most exercises get two phases, picked automatically: the first frame and the
+frame furthest from it. Multi-phase moves (burpee, clean & press...) are
+listed in PHASES with hand-picked frames and labels; their in-between
+phases do exist in the GIFs, just only for 120ms each.
 
 Per exercise:
-  1. A = first frame; B = the frame that differs most from A (the far end
-     of the movement).
-  2. Register B onto A by brute-force translation. The static parts (feet,
-     hands on the floor, the machine, the pull-up bar) match exactly when
-     aligned while the moving limbs never do, so the minimum-difference
-     offset is the one that pins the static parts in place.
-  3. Crop both to the union of their figures plus padding, so small figures
-     (band exercises shot from far away) fill the frame.
+  1. Pick the phase frames.
+  2. Register every phase onto the first: pin the lowest figure row (the
+     floor) and search horizontally on the ground-contact band, where feet,
+     hands and equipment stay put while the body moves.
+  3. Crop all phases to the union of their figures plus padding, so small
+     figures (band exercises shot from far away) fill the frame.
 
 Usage (needs Pillow):
     python3 scripts/extract-key-poses.py
-Reads the source GIFs from assets/exercise-gifs/ (not deployed) and writes
-public/exercises/poses/<id>-a.webp and <id>-b.webp.
+Reads assets/exercise-gifs/ and assets/exercise-storyboards/ (not deployed),
+writes public/exercises/poses/<id>-<n>.webp and src/lib/workout/pose-phases.json.
 """
 
 from __future__ import annotations
@@ -34,11 +37,64 @@ from PIL import Image, ImageChops, ImageFilter, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
 GIF_DIR = ROOT / "assets" / "exercise-gifs"
+BOARD_DIR = ROOT / "assets" / "exercise-storyboards"
 OUT_DIR = ROOT / "public" / "exercises" / "poses"
 DATA = ROOT / "src" / "lib" / "workout" / "exercise-data.ts"
+LABELS_OUT = ROOT / "src" / "lib" / "workout" / "pose-phases.json"
 
-# Most GIFs are the v3 render; these two were re-rendered later.
-GIF_VERSION = {"barbell-glute-bridge": "v5", "cable-seated-rear-lateral-raise": "v4"}
+# Most GIFs are the v3 render; these were re-rendered later. bear-crawl v6
+# comes from the upstream repo: side view instead of the v3 back view, where
+# both key poses looked the same.
+GIF_VERSION = {
+    "cable-seated-rear-lateral-raise": "v4",
+    "bear-crawl": "v6",
+}
+
+DEFAULT_LABELS = ["起始姿势", "动作到位"]
+
+# Hand-picked phases. `frames` index into the GIF; `air` marks frames where
+# the figure is off the floor, which must not be pinned to the floor line.
+# `register: False` keeps raw frame positions: in continuous sequences the
+# frames already share one camera, and phases with different floor contacts
+# (standing on feet vs. plank on hands and feet) can't be aligned anyway.
+PHASES: dict[str, dict] = {
+    "burpee": {
+        "register": False,
+        "frames": [0, 2, 3, 4, 5, 6],
+        "labels": ["站立", "下蹲撑地", "跳成平板", "俯卧撑", "收腿回蹲", "向上跳"],
+        "air": [6],
+    },
+    "dumbbell-burpee": {
+        "register": False,
+        "frames": [0, 2, 3, 4, 5, 6],
+        "labels": ["持铃站立", "下蹲放铃", "跳成平板", "俯卧撑", "收腿回蹲", "持铃站起"],
+    },
+    "barbell-clean-and-press": {
+        "frames": [0, 2, 4, 6],
+        "labels": ["准备", "发力拉起", "翻到肩前", "推过头顶"],
+    },
+    "kettlebell-one-arm-clean-and-jerk": {
+        "frames": [0, 2, 3, 6],
+        "labels": ["准备", "拉起壶铃", "翻到肩前", "推过头顶"],
+    },
+    "mountain-climber": {
+        "frames": [0, 2, 4],
+        "labels": ["高位平板", "一侧膝盖收向胸口", "换另一侧"],
+    },
+    "bear-crawl": {
+        "register": False,
+        "frames": [0, 4, 11],
+        "labels": ["四点支撑，膝盖离地", "对侧手脚向前", "换另一侧"],
+    },
+    # The v5 GIF splices frames from two camera angles, so it looks like the
+    # lifter rotates. The 3x2 storyboard it came from is one consistent angle.
+    "barbell-glute-bridge": {
+        "storyboard": "barbell-glute-bridge.png",
+        "grid": (3, 2),
+        "cells": [(0, 0), (0, 1)],
+        "labels": ["仰卧，杠铃压在髋部", "臀部发力顶到最高"],
+    },
+}
 
 SEARCH = 56          # max registration shift, in source pixels
 STEP = 2             # search granularity
@@ -134,39 +190,83 @@ def square_crop(box, size, pad):
     return (left, top, left + side, top + side)
 
 
-def exercise_sources() -> dict[str, Path]:
-    ids = re.findall(r'^\s+id: "([a-z0-9-]+)",', DATA.read_text(), re.M)
-    return {i: GIF_DIR / f"{i}-{GIF_VERSION.get(i, 'v3')}.gif" for i in ids}
+def exercise_ids() -> list[str]:
+    return re.findall(r'^\s+id: "([a-z0-9-]+)",', DATA.read_text(), re.M)
+
+
+def storyboard_cells(spec: dict) -> list[Image.Image]:
+    board = Image.open(BOARD_DIR / spec["storyboard"]).convert("RGB")
+    cols, rows = spec["grid"]
+    w, h = board.width // cols, board.height // rows
+    side = min(w, h)
+    cells = []
+    for col, row in spec["cells"]:
+        cx, cy = col * w + w // 2, row * h + h // 2
+        cells.append(board.crop((cx - side // 2, cy - side // 2, cx + side // 2, cy + side // 2)))
+    return cells
+
+
+def phase_frames(eid: str) -> tuple[list[Image.Image], list[str], set[int]] | None:
+    """Return (frames, labels, indices of airborne frames) for one exercise."""
+    spec = PHASES.get(eid, {})
+    if "storyboard" in spec:
+        return storyboard_cells(spec), spec["labels"], set()
+    src = GIF_DIR / f"{eid}-{GIF_VERSION.get(eid, 'v3')}.gif"
+    if not src.exists():
+        print(f"!! missing {src.name}", file=sys.stderr)
+        return None
+    frames = load_frames(src)
+    if "frames" in spec:
+        picked = [frames[i] for i in spec["frames"]]
+        air = {spec["frames"].index(i) for i in spec.get("air", [])}
+        if spec.get("register") is False:
+            air = set(range(len(picked)))
+        return picked, spec["labels"], air
+    a = frames[0]
+    b = max(frames, key=lambda f: diff(a, f))
+    return [a, b], DEFAULT_LABELS, set()
 
 
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    report = {}
-    for eid, src in exercise_sources().items():
-        if not src.exists():
-            print(f"!! missing {src.name}", file=sys.stderr)
+    for old in OUT_DIR.glob("*.webp"):
+        old.unlink()
+    report, labels_out = {}, {}
+    for eid in exercise_ids():
+        picked = phase_frames(eid)
+        if picked is None:
             continue
-        frames = load_frames(src)
-        a = frames[0]
-        bg = background(a)
-        b = max(frames, key=lambda f: diff(a, f))
-        b, dx, dy = register(a, b, bg)
+        frames, labels, air = picked
+        assert len(frames) == len(labels), eid
+        first = frames[0]
+        bg = background(first)
+        aligned, shifts = [first], [(0, 0)]
+        for i, frame in enumerate(frames[1:], start=1):
+            if i in air:
+                aligned.append(frame)
+                shifts.append((0, 0))
+            else:
+                img, dx, dy = register(first, frame, bg)
+                aligned.append(img)
+                shifts.append((dx, dy))
 
-        boxes = [bb for bb in (figure_bbox(a, bg), figure_bbox(b, bg)) if bb]
+        boxes = [bb for bb in (figure_bbox(f, bg) for f in aligned) if bb]
         union = (
             min(bb[0] for bb in boxes), min(bb[1] for bb in boxes),
             max(bb[2] for bb in boxes), max(bb[3] for bb in boxes),
         )
-        crop = square_crop(union, a.size, PAD)
+        crop = square_crop(union, first.size, PAD)
         side = crop[2] - crop[0]
         out = min(side, MAX_SIZE)
-        for tag, img in (("a", a), ("b", b)):
+        for n, img in enumerate(aligned):
             img.crop(crop).resize((out, out), Image.LANCZOS).save(
-                OUT_DIR / f"{eid}-{tag}.webp", quality=82, method=6
+                OUT_DIR / f"{eid}-{n}.webp", quality=82, method=6
             )
-        report[eid] = {"shift": [dx, dy], "crop": side, "frames": len(frames)}
-        print(f"{eid:38} shift=({dx:+3},{dy:+3})  crop={side}px")
+        labels_out[eid] = labels
+        report[eid] = {"shifts": shifts, "crop": side}
+        print(f"{eid:38} phases={len(frames)}  shifts={shifts}  crop={side}px")
 
+    LABELS_OUT.write_text(json.dumps(labels_out, ensure_ascii=False, indent=1) + "\n")
     (GIF_DIR / "_pose-report.json").write_text(json.dumps(report, indent=1))
     return 0
 
