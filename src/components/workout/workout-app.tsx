@@ -1,15 +1,15 @@
 "use client";
 
-import Image from "next/image";
-
 import "./workout.css";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   type EquipmentId,
   type Level,
   type MuscleId,
 } from "@/lib/workout/exercise-data";
 import { EXERCISE_DEMOS, getExerciseDemo } from "@/lib/workout/exercise-media";
+
+import { ExercisePoses, PoseLoop } from "./exercise-poses";
 import {
   generateWorkout,
   replaceExercise,
@@ -37,11 +37,6 @@ type Screen =
   | "demos";
 
 type SyncState = "loading" | "synced" | "offline";
-
-type BeforeInstallPromptEvent = Event & {
-  prompt: () => Promise<void>;
-  userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
-};
 
 const MUSCLES: Array<{
   id: MuscleId;
@@ -100,6 +95,12 @@ const equipmentLabel = (id: EquipmentId) =>
 
 const muscleLabel = (id: MuscleId) =>
   MUSCLES.find((item) => item.id === id)?.label ?? id;
+
+/** "30 秒" / "前后各 20 秒" → 30 / 20; rep-based targets → null. */
+const timedSeconds = (reps: string) => {
+  const match = reps.match(/(\d+)\s*秒/);
+  return match ? Number(match[1]) : null;
+};
 
 const makeId = (prefix: string) =>
   typeof crypto !== "undefined" && "randomUUID" in crypto
@@ -219,9 +220,9 @@ function WorkoutScreens() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [currentSet, setCurrentSet] = useState(1);
   const [restSeconds, setRestSeconds] = useState(0);
+  // Seconds left on a timed set (e.g. "30 秒"); null when no timer runs.
+  const [setTimer, setSetTimer] = useState<number | null>(null);
   const [toast, setToast] = useState("");
-  const [installPrompt, setInstallPrompt] =
-    useState<BeforeInstallPromptEvent | null>(null);
   const [history, setHistory] = useState<WorkoutSession[]>([]);
   const [favorites, setFavorites] = useState<FavoritePlan[]>([]);
   const [syncState, setSyncState] = useState<SyncState>("loading");
@@ -290,16 +291,9 @@ function WorkoutScreens() {
       setSyncState("synced");
     }, 0);
 
-    const handleInstallPrompt = (event: Event) => {
-      event.preventDefault();
-      setInstallPrompt(event as BeforeInstallPromptEvent);
-    };
-
-    window.addEventListener("beforeinstallprompt", handleInstallPrompt);
     return () => {
       active = false;
       window.clearTimeout(hydrationTimer);
-      window.removeEventListener("beforeinstallprompt", handleInstallPrompt);
     };
   }, []);
 
@@ -379,6 +373,7 @@ function WorkoutScreens() {
   };
 
   const swapExercise = (index: number) => {
+    setSetTimer(null);
     const nextPlan = replaceExercise(plan, index, {
       ...options,
       seed: `${seed}:manual-swap`,
@@ -420,6 +415,7 @@ function WorkoutScreens() {
 
   const completeSet = () => {
     if (!currentItem) return;
+    setSetTimer(null);
 
     if (
       currentSet >= currentItem.sets &&
@@ -439,19 +435,22 @@ function WorkoutScreens() {
     }
   };
 
-  const installApp = async () => {
-    if (!installPrompt) {
-      showToast("打开浏览器菜单，选择“添加到主屏幕”");
+  const completeSetRef = useRef(completeSet);
+  completeSetRef.current = completeSet;
+
+  useEffect(() => {
+    if (setTimer === null) return;
+    if (setTimer <= 0) {
+      navigator.vibrate?.(200);
+      completeSetRef.current();
       return;
     }
-
-    await installPrompt.prompt();
-    const choice = await installPrompt.userChoice;
-    if (choice.outcome === "accepted") {
-      setInstallPrompt(null);
-      showToast("练哪儿已添加到桌面");
-    }
-  };
+    const timer = window.setTimeout(
+      () => setSetTimer((value) => (value === null ? null : value - 1)),
+      1000,
+    );
+    return () => window.clearTimeout(timer);
+  }, [setTimer]);
 
   const sharePlan = async () => {
     const text = `我在「练哪儿」抽到了一套 ${selectedMuscleNames} ${duration} 分钟训练：${plan
@@ -536,6 +535,7 @@ function WorkoutScreens() {
     const exercise = currentItem.exercise;
     const exerciseDemo = getExerciseDemo(exercise.id);
     const progress = ((currentIndex + 1) / plan.length) * 100;
+    const timed = timedSeconds(currentItem.reps);
 
     return (
       <main className="workout-shell">
@@ -543,7 +543,10 @@ function WorkoutScreens() {
           <button
             className="workout-exit"
             type="button"
-            onClick={() => moveTo("plan")}
+            onClick={() => {
+              setSetTimer(null);
+              moveTo("plan");
+            }}
             aria-label="返回训练方案"
           >
             ←
@@ -570,41 +573,27 @@ function WorkoutScreens() {
         </header>
 
         <section className="workout-stage">
-          <div
-            className={exerciseDemo ? "motion-card has-demo" : "motion-card"}
-            data-muscle={exercise.muscles[0]}
-            aria-label={`${exercise.nameZh} 动作示意`}
-          >
-            {exerciseDemo ? (
-              <>
-                <Image
-                  className="motion-demo"
-                  src={exerciseDemo.src}
-                  alt={exerciseDemo.alt}
-                  width={480}
-                  height={480}
-                  sizes="(max-width: 720px) 92vw, 520px"
-                  unoptimized
-                  priority
-                />
-                <span className="demo-live-badge">AI 辅助原创 · 循环</span>
-              </>
-            ) : (
-              <>
-                <div className="motion-orbit motion-orbit-one" />
-                <div className="motion-orbit motion-orbit-two" />
-                <div className="motion-figure">
-                  <span className="motion-head" />
-                  <span className="motion-body" />
-                  <span className="motion-arm motion-arm-left" />
-                  <span className="motion-arm motion-arm-right" />
-                  <span className="motion-leg motion-leg-left" />
-                  <span className="motion-leg motion-leg-right" />
-                </div>
-                <span className="motion-caption">动作节奏示意</span>
-              </>
-            )}
-          </div>
+          {exerciseDemo ? (
+            <ExercisePoses demo={exerciseDemo} key={exercise.id} priority />
+          ) : (
+            <div
+              className="motion-card"
+              data-muscle={exercise.muscles[0]}
+              aria-label={`${exercise.nameZh} 动作示意`}
+            >
+              <div className="motion-orbit motion-orbit-one" />
+              <div className="motion-orbit motion-orbit-two" />
+              <div className="motion-figure">
+                <span className="motion-head" />
+                <span className="motion-body" />
+                <span className="motion-arm motion-arm-left" />
+                <span className="motion-arm motion-arm-right" />
+                <span className="motion-leg motion-leg-left" />
+                <span className="motion-leg motion-leg-right" />
+              </div>
+              <span className="motion-caption">动作节奏示意</span>
+            </div>
+          )}
 
           {exerciseDemo && (
             <p className="workout-form-cue">
@@ -654,7 +643,8 @@ function WorkoutScreens() {
             ))}
           </div>
 
-          <details className="coaching-card">
+          {/* Open by default: these steps are what make the pictures make sense. */}
+          <details className="coaching-card" open>
             <summary>动作要领</summary>
             <ol>
               {exercise.instructions.map((instruction, index) => (
@@ -675,10 +665,23 @@ function WorkoutScreens() {
           >
             换一个动作
           </button>
-          <button className="complete-set-button" type="button" onClick={completeSet}>
-            <span>完成这一组</span>
-            <strong>✓</strong>
-          </button>
+          {timed !== null && setTimer === null ? (
+            <button
+              className="complete-set-button"
+              type="button"
+              onClick={() => setSetTimer(timed)}
+            >
+              <span>开始计时 · {timed} 秒</span>
+              <strong>▶</strong>
+            </button>
+          ) : (
+            <button className="complete-set-button" type="button" onClick={completeSet}>
+              <span>
+                {setTimer !== null ? `还剩 ${setTimer} 秒 · 提前完成` : "完成这一组"}
+              </span>
+              <strong>✓</strong>
+            </button>
+          )}
         </div>
 
         {restSeconds > 0 && (
@@ -720,7 +723,7 @@ function WorkoutScreens() {
             onClick={() => moveTo("demos")}
             aria-current={screen === "demos" ? "page" : undefined}
           >
-            <span>动作动画</span>
+            <span>动作库</span>
             <span className="demo-count">{EXERCISE_DEMOS.length}</span>
           </button>
           <button
@@ -729,12 +732,8 @@ function WorkoutScreens() {
             onClick={() => moveTo("insights")}
             aria-current={screen === "insights" ? "page" : undefined}
           >
-            <span>训练记录</span>
+            <span>记录</span>
             <span className="history-count">{history.length}</span>
-          </button>
-          <button className="install-button" type="button" onClick={installApp}>
-            <span>添加到桌面</span>
-            <strong>↘</strong>
           </button>
         </div>
       </header>
@@ -1045,35 +1044,19 @@ function WorkoutScreens() {
 
           <div className="demos-heading">
             <div>
-              <span className="eyebrow">ORIGINAL MOTION STUDIES</span>
+              <span className="eyebrow">MOVE LIBRARY</span>
               <h1>先看动作，再开练。</h1>
               <p>
-                {EXERCISE_DEMOS.length} 个 AI 辅助原创循环示范，先看清关节轨迹和起止位置。
+                每个动作拆成「起始」和「到位」两个姿势，慢慢交替播放。点下面的小图可以定格；还没看懂就点「真人视频」。
               </p>
             </div>
-            <span className="demo-note">
-              {EXERCISE_DEMOS.length} 个动作 · 约 2.4 秒循环
-            </span>
+            <span className="demo-note">{EXERCISE_DEMOS.length} 个动作</span>
           </div>
 
           <div className="demo-grid">
-            {EXERCISE_DEMOS.map((demo, index) => (
+            {EXERCISE_DEMOS.map((demo) => (
               <article className="demo-card" key={demo.id}>
-                <div className="demo-media">
-                  <Image
-                    className="motion-demo"
-                    src={demo.src}
-                    alt={demo.alt}
-                    width={480}
-                    height={480}
-                    sizes="(max-width: 720px) 92vw, (max-width: 1100px) 46vw, 520px"
-                    unoptimized
-                  />
-                  <span className="demo-live-badge">LOOP · AI 辅助原创</span>
-                </div>
-                <span className="demo-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
+                <ExercisePoses demo={demo} />
                 <div className="demo-card-copy">
                   <h2>{demo.nameZh}</h2>
                   <small>{demo.view}</small>
@@ -1261,15 +1244,7 @@ function WorkoutScreens() {
                       data-muscle={exercise.muscles[0]}
                     >
                       {exerciseDemo ? (
-                        <Image
-                          className="exercise-symbol-demo"
-                          src={exerciseDemo.src}
-                          alt={`${exercise.nameZh} 动作动画缩略图`}
-                          width={160}
-                          height={120}
-                          sizes="80px"
-                          unoptimized
-                        />
+                        <PoseLoop demo={exerciseDemo} />
                       ) : (
                         <span>
                           {muscleLabel(exercise.muscles[0]).slice(0, 1)}
@@ -1295,7 +1270,7 @@ function WorkoutScreens() {
                       type="button"
                       onClick={() => setExpandedId(expanded ? null : exercise.id)}
                     >
-                      {expanded ? "收起要领" : "查看要领"}
+                      {expanded ? "收起" : "看动作 · 要领"}
                     </button>
                     <button type="button" onClick={() => swapExercise(index)}>
                       换一个 ↻
@@ -1303,14 +1278,17 @@ function WorkoutScreens() {
                   </div>
 
                   {expanded && (
-                    <ol className="instruction-list">
-                      {exercise.instructions.map((instruction, stepIndex) => (
-                        <li key={instruction}>
-                          <span>{stepIndex + 1}</span>
-                          <p>{instruction}</p>
-                        </li>
-                      ))}
-                    </ol>
+                    <div className="exercise-preview">
+                      {exerciseDemo && <ExercisePoses demo={exerciseDemo} />}
+                      <ol className="instruction-list">
+                        {exercise.instructions.map((instruction, stepIndex) => (
+                          <li key={instruction}>
+                            <span>{stepIndex + 1}</span>
+                            <p>{instruction}</p>
+                          </li>
+                        ))}
+                      </ol>
+                    </div>
                   )}
                 </article>
               );

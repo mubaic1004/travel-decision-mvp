@@ -1,0 +1,386 @@
+{
+ "push-up": {
+  "shift": [
+   36,
+   -12
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "band-bench-press": {
+  "shift": [
+   16,
+   28
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "dumbbell-bench-press": {
+  "shift": [
+   0,
+   26
+  ],
+  "crop": 471,
+  "frames": 8
+ },
+ "dumbbell-incline-bench-press": {
+  "shift": [
+   18,
+   -3
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "barbell-bench-press": {
+  "shift": [
+   2,
+   0
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "cable-standing-fly": {
+  "shift": [
+   50,
+   -5
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "pull-up": {
+  "shift": [
+   8,
+   5
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "dumbbell-one-arm-row": {
+  "shift": [
+   20,
+   -1
+  ],
+  "crop": 448,
+  "frames": 8
+ },
+ "dumbbell-bent-over-row": {
+  "shift": [
+   54,
+   1
+  ],
+  "crop": 427,
+  "frames": 8
+ },
+ "barbell-bent-over-row": {
+  "shift": [
+   28,
+   12
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "cable-lat-pulldown": {
+  "shift": [
+   54,
+   -2
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "cable-seated-row": {
+  "shift": [
+   22,
+   2
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "dumbbell-standing-overhead-press": {
+  "shift": [
+   38,
+   0
+  ],
+  "crop": 478,
+  "frames": 8
+ },
+ "dumbbell-lateral-raise": {
+  "shift": [
+   32,
+   3
+  ],
+  "crop": 468,
+  "frames": 8
+ },
+ "dumbbell-rear-fly": {
+  "shift": [
+   54,
+   0
+  ],
+  "crop": 465,
+  "frames": 8
+ },
+ "barbell-seated-overhead-press": {
+  "shift": [
+   18,
+   -1
+  ],
+  "crop": 471,
+  "frames": 8
+ },
+ "cable-seated-rear-lateral-raise": {
+  "shift": [
+   0,
+   13
+  ],
+  "crop": 480,
+  "frames": 9
+ },
+ "band-shoulder-press": {
+  "shift": [
+   26,
+   0
+  ],
+  "crop": 477,
+  "frames": 8
+ },
+ "dumbbell-biceps-curl": {
+  "shift": [
+   24,
+   0
+  ],
+  "crop": 466,
+  "frames": 8
+ },
+ "dumbbell-hammer-curl": {
+  "shift": [
+   54,
+   0
+  ],
+  "crop": 468,
+  "frames": 8
+ },
+ "dumbbell-seated-triceps-extension": {
+  "shift": [
+   42,
+   -15
+  ],
+  "crop": 465,
+  "frames": 8
+ },
+ "band-alternating-biceps-curl": {
+  "shift": [
+   44,
+   -1
+  ],
+  "crop": 480,
+  "frames": 12
+ },
+ "cable-triceps-pushdown": {
+  "shift": [
+   8,
+   0
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "close-grip-push-up": {
+  "shift": [
+   16,
+   -4
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "dead-bug": {
+  "shift": [
+   -2,
+   -10
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "air-bike": {
+  "shift": [
+   34,
+   -15
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "reverse-crunch": {
+  "shift": [
+   -8,
+   -11
+  ],
+  "crop": 468,
+  "frames": 8
+ },
+ "russian-twist": {
+  "shift": [
+   4,
+   14
+  ],
+  "crop": 424,
+  "frames": 8
+ },
+ "front-plank-with-twist": {
+  "shift": [
+   26,
+   -20
+  ],
+  "crop": 470,
+  "frames": 8
+ },
+ "cable-kneeling-crunch": {
+  "shift": [
+   18,
+   -2
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "walking-lunge": {
+  "shift": [
+   -14,
+   1
+  ],
+  "crop": 448,
+  "frames": 8
+ },
+ "split-squats": {
+  "shift": [
+   48,
+   -4
+  ],
+  "crop": 477,
+  "frames": 8
+ },
+ "dumbbell-goblet-squat": {
+  "shift": [
+   28,
+   -1
+  ],
+  "crop": 456,
+  "frames": 8
+ },
+ "barbell-full-squat": {
+  "shift": [
+   -4,
+   28
+  ],
+  "crop": 463,
+  "frames": 8
+ },
+ "barbell-romanian-deadlift": {
+  "shift": [
+   -14,
+   19
+  ],
+  "crop": 465,
+  "frames": 8
+ },
+ "bodyweight-standing-calf-raise": {
+  "shift": [
+   30,
+   0
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "low-glute-bridge": {
+  "shift": [
+   0,
+   35
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "barbell-glute-bridge": {
+  "shift": [
+   0,
+   0
+  ],
+  "crop": 480,
+  "frames": 9
+ },
+ "dumbbell-romanian-deadlift": {
+  "shift": [
+   38,
+   0
+  ],
+  "crop": 471,
+  "frames": 8
+ },
+ "band-squat": {
+  "shift": [
+   40,
+   1
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "band-kneeling-hip-thrust": {
+  "shift": [
+   0,
+   15
+  ],
+  "crop": 480,
+  "frames": 8
+ },
+ "kettlebell-swing": {
+  "shift": [
+   50,
+   -6
+  ],
+  "crop": 459,
+  "frames": 8
+ },
+ "burpee": {
+  "shift": [
+   8,
+   0
+  ],
+  "crop": 458,
+  "frames": 12
+ },
+ "bear-crawl": {
+  "shift": [
+   54,
+   -4
+  ],
+  "crop": 436,
+  "frames": 12
+ },
+ "mountain-climber": {
+  "shift": [
+   2,
+   8
+  ],
+  "crop": 373,
+  "frames": 12
+ },
+ "dumbbell-burpee": {
+  "shift": [
+   56,
+   12
+  ],
+  "crop": 446,
+  "frames": 12
+ },
+ "barbell-clean-and-press": {
+  "shift": [
+   26,
+   -6
+  ],
+  "crop": 426,
+  "frames": 12
+ },
+ "kettlebell-one-arm-clean-and-jerk": {
+  "shift": [
+   28,
+   -17
+  ],
+  "crop": 445,
+  "frames": 12
+ }
+}
