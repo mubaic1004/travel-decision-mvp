@@ -3,6 +3,7 @@ import baseMetadata from "./manifests/base.json";
 import lowerFullMetadata from "./manifests/lower-full.json";
 import shoulderMetadata from "./manifests/shoulders.json";
 import upperMetadata from "./manifests/upper.json";
+import expandedMetadata from "./manifests/expanded.json";
 import { EXERCISES } from "./exercise-data";
 import POSE_PHASES from "./pose-phases.json";
 
@@ -32,6 +33,7 @@ const DEMO_METADATA = [
   ...shoulderMetadata,
   ...armsCoreMetadata,
   ...lowerFullMetadata,
+  ...expandedMetadata,
 ] satisfies DemoMetadata[];
 
 const metadataById = new Map(

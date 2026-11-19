@@ -396,7 +396,7 @@
     0
    ],
    [
-    -14,
+    -50,
     1
    ]
   ],
@@ -675,6 +675,1946 @@
    [
     26,
     -19
+   ]
+  ],
+  "crop": 480
+ },
+ "incline-push-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    26
+   ]
+  ],
+  "crop": 480
+ },
+ "decline-push-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    39
+   ]
+  ],
+  "crop": 480
+ },
+ "wide-grip-push-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -42,
+    14
+   ]
+  ],
+  "crop": 480
+ },
+ "archer-push-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    19
+   ]
+  ],
+  "crop": 477
+ },
+ "dumbbell-floor-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    8,
+    50
+   ]
+  ],
+  "crop": 432
+ },
+ "dumbbell-decline-bench-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    -12
+   ]
+  ],
+  "crop": 391
+ },
+ "dumbbell-squeeze-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 469
+ },
+ "dumbbell-pullover": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -30,
+    29
+   ]
+  ],
+  "crop": 468
+ },
+ "barbell-incline-bench-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    18
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-decline-bench-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "crop": 454
+ },
+ "barbell-floor-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    8,
+    23
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-close-grip-bench-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    14
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-low-to-high-fly": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    8,
+    -3
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-high-to-low-fly": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-single-arm-chest-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    2
+   ]
+  ],
+  "crop": 480
+ },
+ "band-standing-chest-fly": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    -1
+   ]
+  ],
+  "crop": 480
+ },
+ "band-resisted-push-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    -12
+   ]
+  ],
+  "crop": 454
+ },
+ "kettlebell-floor-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    9
+   ]
+  ],
+  "crop": 480
+ },
+ "inverted-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    -4
+   ]
+  ],
+  "crop": 480
+ },
+ "scapular-pull-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    28,
+    28
+   ]
+  ],
+  "crop": 480
+ },
+ "chin-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-chest-supported-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -6,
+    12
+   ]
+  ],
+  "crop": 432
+ },
+ "dumbbell-renegade-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -86,
+    21
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-reverse-grip-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -12,
+    0
+   ]
+  ],
+  "crop": 412
+ },
+ "barbell-pendlay-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    52,
+    54
+   ]
+  ],
+  "crop": 445
+ },
+ "barbell-seal-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    13
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-landmine-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -12,
+    9
+   ]
+  ],
+  "crop": 477
+ },
+ "cable-straight-arm-pulldown": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-half-kneeling-single-arm-pulldown": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-rope-face-pull": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -18,
+    -1
+   ]
+  ],
+  "crop": 480
+ },
+ "band-lat-pulldown": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "crop": 480
+ },
+ "band-seated-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -12,
+    20
+   ]
+  ],
+  "crop": 460
+ },
+ "band-straight-arm-pulldown": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "kettlebell-gorilla-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -56,
+    26
+   ]
+  ],
+  "crop": 436
+ },
+ "kettlebell-plank-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 444
+ },
+ "kettlebell-half-kneeling-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    70,
+    29
+   ]
+  ],
+  "crop": 392
+ },
+ "wall-handstand-hold": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    56,
+    6
+   ]
+  ],
+  "crop": 453
+ },
+ "wall-handstand-shoulder-tap": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -14,
+    11
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-seated-overhead-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    5
+   ]
+  ],
+  "crop": 471
+ },
+ "dumbbell-front-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    13
+   ]
+  ],
+  "crop": 451
+ },
+ "barbell-standing-overhead-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -4,
+    -4
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-push-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-y-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    13
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-front-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    2
+   ]
+  ],
+  "crop": 480
+ },
+ "band-lateral-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    -6
+   ]
+  ],
+  "crop": 480
+ },
+ "band-external-rotation": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "kettlebell-one-arm-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "kettlebell-bottoms-up-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    -3
+   ]
+  ],
+  "crop": 480
+ },
+ "pike-push-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    42,
+    11
+   ]
+  ],
+  "crop": 415
+ },
+ "dumbbell-arnold-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -6,
+    5
+   ]
+  ],
+  "crop": 454
+ },
+ "barbell-front-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    28,
+    20
+   ]
+  ],
+  "crop": 468
+ },
+ "cable-one-arm-lateral-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "band-pull-apart": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    1
+   ]
+  ],
+  "crop": 480
+ },
+ "kettlebell-halo": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    54,
+    0
+   ]
+  ],
+  "crop": 432
+ },
+ "bench-dip": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -10,
+    24
+   ]
+  ],
+  "crop": 480
+ },
+ "bodyweight-triceps-extension": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -22,
+    42
+   ]
+  ],
+  "crop": 480
+ },
+ "crab-triceps-dip": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -20,
+    11
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-incline-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    19
+   ]
+  ],
+  "crop": 412
+ },
+ "dumbbell-concentration-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    27
+   ]
+  ],
+  "crop": 405
+ },
+ "dumbbell-triceps-kickback": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -8,
+    21
+   ]
+  ],
+  "crop": 418
+ },
+ "barbell-biceps-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    8,
+    6
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-reverse-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    13
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-lying-triceps-extension": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    9
+   ]
+  ],
+  "crop": 460
+ },
+ "cable-rope-hammer-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    14,
+    2
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-overhead-triceps-extension": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    1
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-one-arm-biceps-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "crop": 480
+ },
+ "band-triceps-pushdown": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "band-overhead-triceps-extension": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    7
+   ]
+  ],
+  "crop": 480
+ },
+ "band-hammer-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "crop": 462
+ },
+ "kettlebell-biceps-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    26,
+    5
+   ]
+  ],
+  "crop": 448
+ },
+ "kettlebell-close-grip-floor-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    14,
+    10
+   ]
+  ],
+  "crop": 454
+ },
+ "kettlebell-lying-triceps-extension": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    29
+   ]
+  ],
+  "crop": 474
+ },
+ "forearm-plank": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -4,
+    30
+   ]
+  ],
+  "crop": 480
+ },
+ "side-plank-hip-lift": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "bird-dog": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-side-bend": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    16,
+    23
+   ]
+  ],
+  "crop": 447
+ },
+ "dumbbell-suitcase-march": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    -4
+   ]
+  ],
+  "crop": 430
+ },
+ "dumbbell-weighted-crunch": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    8
+   ]
+  ],
+  "crop": 470
+ },
+ "barbell-rollout": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-landmine-rotation": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    86,
+    15
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-front-rack-march": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -24,
+    17
+   ]
+  ],
+  "crop": 458
+ },
+ "cable-wood-chop": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    22,
+    -5
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-pallof-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    -3
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-standing-lift": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -2,
+    -1
+   ]
+  ],
+  "crop": 480
+ },
+ "band-anti-rotation-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -4,
+    7
+   ]
+  ],
+  "crop": 459
+ },
+ "band-diagonal-chop": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    14,
+    16
+   ]
+  ],
+  "crop": 480
+ },
+ "band-dead-bug": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    47
+   ]
+  ],
+  "crop": 458
+ },
+ "kettlebell-windmill": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -4,
+    -11
+   ]
+  ],
+  "crop": 462
+ },
+ "kettlebell-suitcase-march": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    1
+   ]
+  ],
+  "crop": 456
+ },
+ "kettlebell-plank-drag": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    112,
+    3
+   ]
+  ],
+  "crop": 441
+ },
+ "bodyweight-lateral-lunge": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    104,
+    7
+   ]
+  ],
+  "crop": 460
+ },
+ "dumbbell-step-up": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -50,
+    16
+   ]
+  ],
+  "crop": 470
+ },
+ "barbell-front-squat": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    32
+   ]
+  ],
+  "crop": 470
+ },
+ "cable-reverse-lunge": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    7
+   ]
+  ],
+  "crop": 480
+ },
+ "band-lateral-walk": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -28,
+    8
+   ]
+  ],
+  "crop": 441
+ },
+ "kettlebell-sumo-squat": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    9
+   ]
+  ],
+  "crop": 452
+ },
+ "bodyweight-squat-calf-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    11
+   ]
+  ],
+  "crop": 439
+ },
+ "bodyweight-reverse-lunge": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    44,
+    11
+   ]
+  ],
+  "crop": 452
+ },
+ "bodyweight-wall-sit": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "crop": 472
+ },
+ "dumbbell-bulgarian-split-squat": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    23
+   ]
+  ],
+  "crop": 454
+ },
+ "dumbbell-seated-calf-raise": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "crop": 468
+ },
+ "barbell-reverse-lunge": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    78,
+    22
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-zercher-squat": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -10,
+    15
+   ]
+  ],
+  "crop": 469
+ },
+ "cable-standing-leg-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-front-squat": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -4,
+    1
+   ]
+  ],
+  "crop": 480
+ },
+ "band-seated-leg-extension": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    -2
+   ]
+  ],
+  "crop": 480
+ },
+ "band-lying-leg-curl": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    46
+   ]
+  ],
+  "crop": 480
+ },
+ "kettlebell-single-front-rack-squat": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "crop": 477
+ },
+ "bodyweight-single-leg-glute-bridge": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -14,
+    50
+   ]
+  ],
+  "crop": 480
+ },
+ "bodyweight-frog-pump": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 432
+ },
+ "bodyweight-donkey-kick": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    16,
+    22
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-hip-thrust": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    23
+   ]
+  ],
+  "crop": 469
+ },
+ "dumbbell-sumo-squat": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -16,
+    16
+   ]
+  ],
+  "crop": 469
+ },
+ "dumbbell-curtsy-lunge": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -22,
+    8
+   ]
+  ],
+  "crop": 427
+ },
+ "barbell-hip-thrust": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-sumo-deadlift": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -58,
+    28
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-good-morning": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    34
+   ]
+  ],
+  "crop": 454
+ },
+ "cable-pull-through": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-standing-hip-abduction": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-standing-hip-extension": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    14
+   ]
+  ],
+  "crop": 480
+ },
+ "band-clamshell": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -18,
+    33
+   ]
+  ],
+  "crop": 480
+ },
+ "band-donkey-kick": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -10,
+    32
+   ]
+  ],
+  "crop": 470
+ },
+ "band-monster-walk": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    36,
+    -30
+   ]
+  ],
+  "crop": 456
+ },
+ "kettlebell-sumo-deadlift": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -20,
+    15
+   ]
+  ],
+  "crop": 440
+ },
+ "kettlebell-single-leg-romanian-deadlift": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 448
+ },
+ "kettlebell-side-lunge": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -76,
+    21
+   ]
+  ],
+  "crop": 459
+ },
+ "jumping-jack": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "inchworm-walkout": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 465
+ },
+ "skater-jump": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crop": 438
+ },
+ "dumbbell-thruster": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    38,
+    -5
+   ],
+   [
+    32,
+    7
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-man-maker": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    52,
+    -2
+   ],
+   [
+    -68,
+    8
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    72,
+    0
+   ]
+  ],
+  "crop": 480
+ },
+ "dumbbell-squat-clean": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    44,
+    2
+   ],
+   [
+    -4,
+    34
+   ],
+   [
+    58,
+    25
+   ]
+  ],
+  "crop": 439
+ },
+ "barbell-conventional-deadlift": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    -66,
+    20
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-thruster": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    20,
+    10
+   ]
+  ],
+  "crop": 480
+ },
+ "barbell-hang-power-clean": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    22,
+    10
+   ]
+  ],
+  "crop": 427
+ },
+ "cable-squat-to-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-deadlift-to-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "crop": 480
+ },
+ "cable-clean-and-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    50,
+    -9
+   ],
+   [
+    4,
+    -4
+   ]
+  ],
+  "crop": 480
+ },
+ "band-thruster": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    46,
+    0
+   ],
+   [
+    36,
+    12
+   ]
+  ],
+  "crop": 480
+ },
+ "band-squat-to-row": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "crop": 422
+ },
+ "band-clean-and-press": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    56,
+    0
+   ],
+   [
+    26,
+    1
+   ]
+  ],
+  "crop": 480
+ },
+ "kettlebell-thruster": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    3
+   ],
+   [
+    30,
+    -5
+   ]
+  ],
+  "crop": 480
+ },
+ "kettlebell-high-pull": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    -3
+   ]
+  ],
+  "crop": 472
+ },
+ "kettlebell-snatch": {
+  "shifts": [
+   [
+    0,
+    0
+   ],
+   [
+    34,
+    -3
+   ],
+   [
+    36,
+    -13
    ]
   ],
   "crop": 480

@@ -40,14 +40,26 @@ GIF_DIR = ROOT / "assets" / "exercise-gifs"
 BOARD_DIR = ROOT / "assets" / "exercise-storyboards"
 OUT_DIR = ROOT / "public" / "exercises" / "poses"
 DATA = ROOT / "src" / "lib" / "workout" / "exercise-data.ts"
+EXPANDED = ROOT / "src" / "lib" / "workout" / "exercise-data-expanded.json"
 LABELS_OUT = ROOT / "src" / "lib" / "workout" / "pose-phases.json"
 
-# Most GIFs are the v3 render; these were re-rendered later. bear-crawl v6
-# comes from the upstream repo: side view instead of the v3 back view, where
-# both key poses looked the same.
+# Most GIFs are the v3 render; these were re-rendered upstream later and the
+# table mirrors DEMO_ASSET_VERSION_BY_ID in liannaar-workout. (bear-crawl v6,
+# for one, is a side view; v3's back view made start and end look the same.)
 GIF_VERSION = {
-    "cable-seated-rear-lateral-raise": "v4",
+    "band-triceps-pushdown": "v4",
     "bear-crawl": "v6",
+    "cable-one-arm-lateral-raise": "v4",
+    "cable-rope-hammer-curl": "v4",
+    "cable-seated-rear-lateral-raise": "v4",
+    "dumbbell-thruster": "v4",
+    "inchworm-walkout": "v4",
+    "inverted-row": "v6",
+    "jumping-jack": "v4",
+    "kettlebell-floor-press": "v6",
+    "kettlebell-halo": "v4",
+    "scapular-pull-up": "v4",
+    "skater-jump": "v5",
 }
 
 DEFAULT_LABELS = ["起始姿势", "动作到位"]
@@ -86,6 +98,65 @@ PHASES: dict[str, dict] = {
         "frames": [0, 4, 11],
         "labels": ["四点支撑，膝盖离地", "对侧手脚向前", "换另一侧"],
     },
+    # ── expanded catalogue (synced from upstream) ─────────────────────
+    # Compound moves: the 9-frame renders show their middle phases in the
+    # transition frames (#2, #3, #6), and frame #7 is the last phase rather
+    # than a return to the start.
+    "dumbbell-man-maker": {
+        "frames": [0, 2, 4, 6, 7],
+        "labels": ["平板撑铃", "俯卧撑", "单臂划船", "翻铃下蹲", "推过头顶"],
+    },
+    "dumbbell-squat-clean": {
+        "frames": [0, 2, 4, 7],
+        "labels": ["站立持铃", "屈髋蓄力", "下蹲接铃", "站起"],
+    },
+    "barbell-hang-power-clean": {
+        "frames": [0, 2, 4],
+        "labels": ["悬垂站立", "屈髋蓄力", "翻到肩前"],
+    },
+    "kettlebell-snatch": {
+        "frames": [0, 2, 7],
+        "labels": ["准备", "拉起壶铃", "锁定头顶"],
+    },
+    "dumbbell-thruster": {
+        "frames": [0, 4, 9],
+        "labels": ["铃在肩前", "下蹲", "站起推过头顶"],
+    },
+    "barbell-thruster": {
+        "frames": [0, 3, 6],
+        "labels": ["杠铃在肩前", "下蹲", "站起推过头顶"],
+    },
+    "kettlebell-thruster": {
+        "frames": [0, 3, 6],
+        "labels": ["壶铃在胸前", "下蹲", "站起推过头顶"],
+    },
+    "band-thruster": {
+        "frames": [0, 3, 6],
+        "labels": ["弹力带在肩前", "下蹲", "站起推过头顶"],
+    },
+    "cable-clean-and-press": {
+        "frames": [0, 3, 5],
+        "labels": ["俯身握把", "拉到肩前", "推过头顶"],
+    },
+    "band-clean-and-press": {
+        "frames": [0, 3, 6],
+        "labels": ["站立", "拉到肩前", "推过头顶"],
+    },
+    "inchworm-walkout": {
+        "register": False,
+        "frames": [0, 2, 6, 9],
+        "labels": ["站立", "俯身手触地", "手走成平板", "手走回站起"],
+    },
+    "jumping-jack": {
+        "register": False,
+        "frames": [0, 4, 7],
+        "labels": ["并腿站立", "跳开，手臂侧举", "手臂举过头顶"],
+    },
+    "skater-jump": {
+        "register": False,
+        "frames": [0, 4, 7],
+        "labels": ["单腿落地", "侧向跳起", "另一侧落地"],
+    },
     # The v5 GIF splices frames from two camera angles, so it looks like the
     # lifter rotates. The 3x2 storyboard it came from is one consistent angle.
     "barbell-glute-bridge": {
@@ -96,7 +167,9 @@ PHASES: dict[str, dict] = {
     },
 }
 
-SEARCH = 56          # max registration shift, in source pixels
+SEARCH = 56          # max vertical correction, in source pixels
+SEARCH_X = 120       # max horizontal registration shift: some 9-frame
+                     # renders drift sideways by ~100px between holds
 STEP = 2             # search granularity
 BAND = 0.14          # bottom fraction of the figure used for registration
 FG_THRESHOLD = 28    # how far from the background colour counts as figure
@@ -166,16 +239,22 @@ def register(a: Image.Image, b: Image.Image, fill) -> tuple[Image.Image, int, in
     # Horizontal: 1-D search on the ground-contact band.
     x0, y0, x1, y1 = box_a
     band_top = int(y1 - (y1 - y0) * BAND)
-    region = (max(x0 - SEARCH, 0), band_top, min(x1 + SEARCH, a.width), min(y1 + 6, a.height))
+    region = (max(x0 - SEARCH_X, 0), band_top, min(x1 + SEARCH_X, a.width), min(y1 + 6, a.height))
     ga = a.convert("L").crop(region)
     best = None
-    for dx in range(-SEARCH, SEARCH + 1, STEP):
+    for dx in range(-SEARCH_X, SEARCH_X + 1, STEP):
         gb = shift(b, dx, dy, fill).convert("L").crop(region)
         # Small distance penalty: between near-equal matches, move less.
         score = diff(ga, gb) + 0.004 * abs(dx)
         if best is None or score < best[0]:
             best = (score, dx)
     dx = best[1]
+    if abs(dx) >= SEARCH_X:
+        # The best match sits on the search boundary, so the real optimum
+        # (if any) is outside it: typically a move where the feet travel
+        # (lunges, step-ups, skater jumps) and the contact band can't be
+        # matched. Leave the frame where the renderer put it.
+        return b, 0, 0
     return shift(b, dx, dy, fill), dx, dy
 
 
@@ -191,7 +270,9 @@ def square_crop(box, size, pad):
 
 
 def exercise_ids() -> list[str]:
-    return re.findall(r'^\s+id: "([a-z0-9-]+)",', DATA.read_text(), re.M)
+    base = re.findall(r'^\s+id: "([a-z0-9-]+)",', DATA.read_text(), re.M)
+    expanded = json.loads(EXPANDED.read_text())
+    return base + [e["id"] for e in expanded]
 
 
 def storyboard_cells(spec: dict) -> list[Image.Image]:
@@ -223,6 +304,12 @@ def phase_frames(eid: str) -> tuple[list[Image.Image], list[str], set[int]] | No
             air = set(range(len(picked)))
         return picked, spec["labels"], air
     a = frames[0]
+    if len(frames) == 9:
+        # The 9-frame renders (most of the expanded catalogue) hold three
+        # poses: start (#0-1), end (#4-5), back to start (#7-8). Use the
+        # author's own holds; "the frame furthest from #0" is fooled by
+        # re-render jitter and sometimes picks a near-duplicate of #0.
+        return [a, frames[4]], DEFAULT_LABELS, set()
     b = max(frames, key=lambda f: diff(a, f))
     return [a, b], DEFAULT_LABELS, set()
 

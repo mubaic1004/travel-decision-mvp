@@ -1,7 +1,10 @@
+import expandedExercises from "./exercise-data-expanded.json";
+
 /**
- * Curated from mubaic1004/exercises-dataset.
- * This catalogue intentionally contains metadata and original coaching copy only;
- * no image, GIF, or other media paths are included.
+ * The original 48-item catalogue was curated from mubaic1004/exercises-dataset.
+ * The expanded entries (synced from the liannaar-workout repo) and all coaching
+ * copy are maintained locally; no third-party image, GIF, or other media paths
+ * are included.
  */
 
 export type MuscleId =
@@ -43,7 +46,7 @@ export interface Exercise {
   instructions: string[];
 }
 
-export const EXERCISES: Exercise[] = [
+const BASE_EXERCISES: Exercise[] = [
   // Chest
   {
     id: "push-up",
@@ -1020,3 +1023,19 @@ export const EXERCISES: Exercise[] = [
     ],
   },
 ];
+
+export const EXERCISES: Exercise[] = [
+  ...BASE_EXERCISES,
+  ...(expandedExercises as Exercise[]),
+];
+
+const exerciseIds = new Set(EXERCISES.map((exercise) => exercise.id));
+const sourceIds = new Set(EXERCISES.map((exercise) => exercise.sourceId));
+
+if (exerciseIds.size !== EXERCISES.length) {
+  throw new Error("Exercise catalogue contains duplicate ids.");
+}
+
+if (sourceIds.size !== EXERCISES.length) {
+  throw new Error("Exercise catalogue contains duplicate source ids.");
+}

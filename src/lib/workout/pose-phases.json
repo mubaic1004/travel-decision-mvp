@@ -204,5 +204,598 @@
   "拉起壶铃",
   "翻到肩前",
   "推过头顶"
+ ],
+ "incline-push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "decline-push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "wide-grip-push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "archer-push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-floor-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-decline-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-squeeze-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-pullover": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-incline-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-decline-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-floor-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-close-grip-bench-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-low-to-high-fly": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-high-to-low-fly": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-single-arm-chest-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-standing-chest-fly": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-resisted-push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-floor-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "inverted-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "scapular-pull-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "chin-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-chest-supported-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-renegade-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-reverse-grip-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-pendlay-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-seal-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-landmine-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-straight-arm-pulldown": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-half-kneeling-single-arm-pulldown": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-rope-face-pull": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-lat-pulldown": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-seated-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-straight-arm-pulldown": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-gorilla-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-plank-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-half-kneeling-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "wall-handstand-hold": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "wall-handstand-shoulder-tap": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-seated-overhead-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-front-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-standing-overhead-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-push-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-y-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-front-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-lateral-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-external-rotation": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-one-arm-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-bottoms-up-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "pike-push-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-arnold-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-front-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-one-arm-lateral-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-pull-apart": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-halo": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bench-dip": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-triceps-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "crab-triceps-dip": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-incline-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-concentration-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-triceps-kickback": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-biceps-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-reverse-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-lying-triceps-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-rope-hammer-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-overhead-triceps-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-one-arm-biceps-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-triceps-pushdown": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-overhead-triceps-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-hammer-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-biceps-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-close-grip-floor-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-lying-triceps-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "forearm-plank": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "side-plank-hip-lift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bird-dog": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-side-bend": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-suitcase-march": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-weighted-crunch": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-rollout": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-landmine-rotation": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-front-rack-march": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-wood-chop": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-pallof-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-standing-lift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-anti-rotation-press": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-diagonal-chop": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-dead-bug": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-windmill": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-suitcase-march": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-plank-drag": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-lateral-lunge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-step-up": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-front-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-reverse-lunge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-lateral-walk": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-sumo-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-squat-calf-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-reverse-lunge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-wall-sit": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-bulgarian-split-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-seated-calf-raise": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-reverse-lunge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-zercher-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-standing-leg-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-front-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-seated-leg-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-lying-leg-curl": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-single-front-rack-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-single-leg-glute-bridge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-frog-pump": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "bodyweight-donkey-kick": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-hip-thrust": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-sumo-squat": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "dumbbell-curtsy-lunge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-hip-thrust": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-sumo-deadlift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-good-morning": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-pull-through": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-standing-hip-abduction": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-standing-hip-extension": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-clamshell": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-donkey-kick": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-monster-walk": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-sumo-deadlift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-single-leg-romanian-deadlift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-side-lunge": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "jumping-jack": [
+  "并腿站立",
+  "跳开，手臂侧举",
+  "手臂举过头顶"
+ ],
+ "inchworm-walkout": [
+  "站立",
+  "俯身手触地",
+  "手走成平板",
+  "手走回站起"
+ ],
+ "skater-jump": [
+  "单腿落地",
+  "侧向跳起",
+  "另一侧落地"
+ ],
+ "dumbbell-thruster": [
+  "铃在肩前",
+  "下蹲",
+  "站起推过头顶"
+ ],
+ "dumbbell-man-maker": [
+  "平板撑铃",
+  "俯卧撑",
+  "单臂划船",
+  "翻铃下蹲",
+  "推过头顶"
+ ],
+ "dumbbell-squat-clean": [
+  "站立持铃",
+  "屈髋蓄力",
+  "下蹲接铃",
+  "站起"
+ ],
+ "barbell-conventional-deadlift": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "barbell-thruster": [
+  "杠铃在肩前",
+  "下蹲",
+  "站起推过头顶"
+ ],
+ "barbell-hang-power-clean": [
+  "悬垂站立",
+  "屈髋蓄力",
+  "翻到肩前"
+ ],
+ "cable-squat-to-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-deadlift-to-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "cable-clean-and-press": [
+  "俯身握把",
+  "拉到肩前",
+  "推过头顶"
+ ],
+ "band-thruster": [
+  "弹力带在肩前",
+  "下蹲",
+  "站起推过头顶"
+ ],
+ "band-squat-to-row": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "band-clean-and-press": [
+  "站立",
+  "拉到肩前",
+  "推过头顶"
+ ],
+ "kettlebell-thruster": [
+  "壶铃在胸前",
+  "下蹲",
+  "站起推过头顶"
+ ],
+ "kettlebell-high-pull": [
+  "起始姿势",
+  "动作到位"
+ ],
+ "kettlebell-snatch": [
+  "准备",
+  "拉起壶铃",
+  "锁定头顶"
  ]
 }

@@ -1,0 +1,3452 @@
+[
+  {
+    "id": "incline-push-up",
+    "sourceId": "NEW-U001",
+    "nameZh": "上斜俯卧撑",
+    "nameEn": "incline push-up",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "上斜水平推",
+    "sets": 2,
+    "reps": "10–15 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "双手撑在稳固训练凳边缘，身体从头到脚保持一条直线。",
+      "屈肘让胸口靠近凳沿，肘部与躯干约呈 45 度。",
+      "胸肌发力推回，避免塌腰或耸肩。"
+    ]
+  },
+  {
+    "id": "decline-push-up",
+    "sourceId": "NEW-U002",
+    "nameZh": "下斜俯卧撑",
+    "nameEn": "decline push-up",
+    "muscles": [
+      "chest",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "下斜水平推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双脚脚背放在训练凳上，双手略宽于肩撑地。",
+      "收紧核心并屈肘，让上胸向地面下降。",
+      "保持身体成一直线推回，不要让髋部下坠。"
+    ]
+  },
+  {
+    "id": "wide-grip-push-up",
+    "sourceId": "NEW-U003",
+    "nameZh": "宽距俯卧撑",
+    "nameEn": "wide-grip push-up",
+    "muscles": [
+      "chest",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "宽距水平推",
+    "sets": 3,
+    "reps": "8–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "双手放在肩宽约一点五倍的位置，手指朝前。",
+      "身体保持笔直，屈肘让胸口向双手之间下降。",
+      "胸肌发力推回，肩膀始终远离耳朵。"
+    ]
+  },
+  {
+    "id": "archer-push-up",
+    "sourceId": "NEW-U004",
+    "nameZh": "弓箭手俯卧撑",
+    "nameEn": "archer push-up",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "单侧水平推",
+    "sets": 3,
+    "reps": "每侧 6–10 次",
+    "rest": 60,
+    "minutes": 7,
+    "instructions": [
+      "双手宽距撑地，身体保持高位平板姿势。",
+      "向右侧下降并弯曲右肘，左臂逐渐伸直。",
+      "右侧胸肌发力推回中央，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "dumbbell-floor-press",
+    "sourceId": "NEW-U005",
+    "nameZh": "哑铃地板卧推",
+    "nameEn": "dumbbell floor press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "水平推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "仰卧屈膝，双手各持一只哑铃置于胸部两侧。",
+      "上臂轻触地面后，将哑铃推至胸口正上方。",
+      "控制下降至上臂再次接触地面，不要撞击肘部。"
+    ]
+  },
+  {
+    "id": "dumbbell-decline-bench-press",
+    "sourceId": "NEW-U006",
+    "nameZh": "下斜哑铃卧推",
+    "nameEn": "dumbbell decline bench press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "下斜水平推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "仰卧在下斜凳上并固定双腿，双手各持哑铃。",
+      "从下胸两侧将哑铃推向胸口正上方。",
+      "肩胛贴稳凳面，控制哑铃回到胸侧。"
+    ]
+  },
+  {
+    "id": "dumbbell-squeeze-press",
+    "sourceId": "NEW-U007",
+    "nameZh": "哑铃对握挤压卧推",
+    "nameEn": "dumbbell squeeze press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "夹胸水平推",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "仰卧在平凳上，掌心相对，让两只哑铃在胸前贴紧。",
+      "持续向内挤压哑铃，同时将它们推向胸口上方。",
+      "保持哑铃互相接触，缓慢下降到胸前。"
+    ]
+  },
+  {
+    "id": "dumbbell-pullover",
+    "sourceId": "NEW-U008",
+    "nameZh": "哑铃仰卧上拉",
+    "nameEn": "dumbbell pullover",
+    "muscles": [
+      "chest",
+      "back",
+      "arms"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "肩伸展与上拉",
+    "sets": 3,
+    "reps": "10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "仰卧在平凳上，双手托住一只哑铃置于胸口上方。",
+      "肘部保持微屈，将哑铃沿弧线下降至头后。",
+      "胸肌与背阔肌发力，把哑铃沿原路径拉回。"
+    ]
+  },
+  {
+    "id": "barbell-incline-bench-press",
+    "sourceId": "NEW-U009",
+    "nameZh": "上斜杠铃卧推",
+    "nameEn": "barbell incline bench press",
+    "muscles": [
+      "chest",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "上斜推",
+    "sets": 4,
+    "reps": "6–10 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "将凳背调至约 30 度，肩胛后收并双脚踩稳。",
+      "杠铃控制下降至上胸，手腕保持在肘部上方。",
+      "沿斜上方推起杠铃，避免臀部离开凳面。"
+    ]
+  },
+  {
+    "id": "barbell-decline-bench-press",
+    "sourceId": "NEW-U010",
+    "nameZh": "下斜杠铃卧推",
+    "nameEn": "barbell decline bench press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "下斜推",
+    "sets": 4,
+    "reps": "6–10 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "仰卧在下斜凳上并固定双腿，双手略宽于肩握杠。",
+      "将杠铃控制下降至下胸位置。",
+      "胸肌发力推回，臀部和上背始终贴稳凳面。"
+    ]
+  },
+  {
+    "id": "barbell-floor-press",
+    "sourceId": "NEW-U011",
+    "nameZh": "杠铃地板卧推",
+    "nameEn": "barbell floor press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "水平推",
+    "sets": 4,
+    "reps": "6–10 次",
+    "rest": 90,
+    "minutes": 8,
+    "instructions": [
+      "仰卧屈膝，双手略宽于肩握住胸口上方的杠铃。",
+      "屈肘下降，直到上臂轻触地面。",
+      "停顿后将杠铃推起，保持前臂垂直。"
+    ]
+  },
+  {
+    "id": "barbell-close-grip-bench-press",
+    "sourceId": "NEW-U012",
+    "nameZh": "窄握杠铃卧推",
+    "nameEn": "barbell close-grip bench press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "窄握水平推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "平凳仰卧，双手以约肩宽握住杠铃。",
+      "肘部贴近躯干，将杠铃下降至胸部中下方。",
+      "伸肘推回，保持手腕与前臂对齐。"
+    ]
+  },
+  {
+    "id": "cable-low-to-high-fly",
+    "sourceId": "NEW-U013",
+    "nameZh": "低位绳索上斜夹胸",
+    "nameEn": "cable low-to-high fly",
+    "muscles": [
+      "chest",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "上斜水平内收",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "将两侧滑轮调到最低位，站在器械中央并握住手柄。",
+      "肘部微屈，沿斜上方把双手合向上胸前。",
+      "控制双臂沿原路径打开，不让配重突然回落。"
+    ]
+  },
+  {
+    "id": "cable-high-to-low-fly",
+    "sourceId": "NEW-U014",
+    "nameZh": "高位绳索下斜夹胸",
+    "nameEn": "cable high-to-low fly",
+    "muscles": [
+      "chest",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "下斜水平内收",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "将两侧滑轮调到高位，身体微微前倾并握住手柄。",
+      "保持肘部轻微弯曲，将双手沿斜下方合向腹前。",
+      "胸肌收紧后缓慢打开双臂，保持绳索张力。"
+    ]
+  },
+  {
+    "id": "cable-single-arm-chest-press",
+    "sourceId": "NEW-U015",
+    "nameZh": "单臂绳索胸推",
+    "nameEn": "cable single-arm chest press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "单侧水平推",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "背对滑轮分腿站立，右手握住胸高位置的手柄。",
+      "保持躯干正直，用右臂向前推至接近伸直。",
+      "控制右手回到胸侧，左臂只负责平衡，完成后换边。"
+    ]
+  },
+  {
+    "id": "band-standing-chest-fly",
+    "sourceId": "NEW-U016",
+    "nameZh": "站姿弹力带夹胸",
+    "nameEn": "band standing chest fly",
+    "muscles": [
+      "chest",
+      "shoulders"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "水平内收",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "将弹力带中点固定在身后胸高位置，双手握住两端。",
+      "肘部微屈，将双臂从身体两侧合到胸前。",
+      "缓慢打开双臂，保持弹力带持续张力。"
+    ]
+  },
+  {
+    "id": "band-resisted-push-up",
+    "sourceId": "NEW-U017",
+    "nameZh": "弹力带抗阻俯卧撑",
+    "nameEn": "band-resisted push-up",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "抗阻水平推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "将弹力带横跨上背，两端压在双手掌下。",
+      "保持身体笔直，屈肘让胸口接近地面。",
+      "对抗弹力带阻力推起，确保带子始终位于上背。"
+    ]
+  },
+  {
+    "id": "kettlebell-floor-press",
+    "sourceId": "NEW-U018",
+    "nameZh": "壶铃地板卧推",
+    "nameEn": "kettlebell floor press",
+    "muscles": [
+      "chest",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "水平推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "仰卧屈膝，双手各握一只壶铃，铃体靠在前臂外侧。",
+      "上臂触地后将两只壶铃推向胸口上方。",
+      "保持手腕中立，控制壶铃下降至肘部接近地面。"
+    ]
+  },
+  {
+    "id": "inverted-row",
+    "sourceId": "NEW-U019",
+    "nameZh": "反向划船",
+    "nameEn": "inverted row",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "main",
+    "movement": "自重水平拉",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "将横杆固定在腰部高度，仰身正握并伸直双腿。",
+      "收紧核心与臀部，把胸口拉向横杆。",
+      "肩胛收拢后控制下降，身体始终保持笔直。"
+    ]
+  },
+  {
+    "id": "scapular-pull-up",
+    "sourceId": "NEW-U020",
+    "nameZh": "肩胛引体",
+    "nameEn": "scapular pull-up",
+    "muscles": [
+      "back",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "肩胛下沉",
+    "sets": 2,
+    "reps": "8–12 次",
+    "rest": 30,
+    "minutes": 3,
+    "instructions": [
+      "正握单杠自然悬垂，手臂保持伸直。",
+      "不屈肘，主动下沉肩胛并让胸口微微上提。",
+      "缓慢回到完全悬垂，避免摆腿或耸肩。"
+    ]
+  },
+  {
+    "id": "chin-up",
+    "sourceId": "NEW-U021",
+    "nameZh": "反握引体向上",
+    "nameEn": "chin-up",
+    "muscles": [
+      "back",
+      "arms"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "反握垂直拉",
+    "sets": 3,
+    "reps": "尽量完成 5–10 次",
+    "rest": 90,
+    "minutes": 7,
+    "instructions": [
+      "掌心朝向自己，以约肩宽反握单杠。",
+      "下沉肩胛并屈肘，将胸口拉向横杆。",
+      "下巴越过横杆后控制下降至手臂伸直。"
+    ]
+  },
+  {
+    "id": "dumbbell-chest-supported-row",
+    "sourceId": "NEW-U022",
+    "nameZh": "上斜凳俯卧哑铃划船",
+    "nameEn": "dumbbell chest-supported row",
+    "muscles": [
+      "back",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "支撑水平拉",
+    "sets": 3,
+    "reps": "10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "俯卧贴在约 30 度上斜凳上，双手持哑铃自然下垂。",
+      "肘部向后上方移动，将哑铃拉向凳面两侧。",
+      "胸口始终贴凳，收紧背部后缓慢放下。"
+    ]
+  },
+  {
+    "id": "dumbbell-renegade-row",
+    "sourceId": "NEW-U023",
+    "nameZh": "哑铃俯卧撑位划船",
+    "nameEn": "dumbbell renegade row",
+    "muscles": [
+      "back",
+      "arms",
+      "core",
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "抗旋转单臂划船",
+    "sets": 3,
+    "reps": "每侧 8–10 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "双手扶在两只哑铃上进入高位平板，双脚适度分开。",
+      "左手压稳左侧哑铃，右肘向后把右侧哑铃拉向肋骨。",
+      "控制右侧哑铃落地，保持髋部朝向地面后换边。"
+    ]
+  },
+  {
+    "id": "dumbbell-reverse-grip-row",
+    "sourceId": "NEW-U024",
+    "nameZh": "反握哑铃俯身划船",
+    "nameEn": "dumbbell reverse-grip bent-over row",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "反握水平拉",
+    "sets": 3,
+    "reps": "10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "屈髋俯身，掌心向前握住两只哑铃。",
+      "保持背部中立，双肘贴近身体向后拉。",
+      "把哑铃拉向腰侧后控制下放，不要抬起躯干。"
+    ]
+  },
+  {
+    "id": "barbell-pendlay-row",
+    "sourceId": "NEW-U025",
+    "nameZh": "潘德雷杠铃划船",
+    "nameEn": "barbell Pendlay row",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "地面起始水平拉",
+    "sets": 4,
+    "reps": "6–8 次",
+    "rest": 90,
+    "minutes": 8,
+    "instructions": [
+      "屈髋让躯干接近水平，杠铃静置地面。",
+      "保持背部中立，快速把杠铃拉向下胸。",
+      "控制杠铃回到地面并完全停稳，再开始下一次。"
+    ]
+  },
+  {
+    "id": "barbell-seal-row",
+    "sourceId": "NEW-U026",
+    "nameZh": "俯卧高凳杠铃划船",
+    "nameEn": "barbell seal row",
+    "muscles": [
+      "back",
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "俯卧支撑水平拉",
+    "sets": 4,
+    "reps": "8–10 次",
+    "rest": 75,
+    "minutes": 8,
+    "instructions": [
+      "俯卧在足够高的平凳上，双手握杠并让手臂垂直。",
+      "胸口贴凳，把杠铃拉向凳面下方。",
+      "肩胛收紧后缓慢伸直手臂，避免腰部借力。"
+    ]
+  },
+  {
+    "id": "barbell-landmine-row",
+    "sourceId": "NEW-U027",
+    "nameZh": "地雷架杠铃划船",
+    "nameEn": "barbell landmine row",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "地雷架水平拉",
+    "sets": 4,
+    "reps": "8–12 次",
+    "rest": 75,
+    "minutes": 8,
+    "instructions": [
+      "跨站在杠铃上方，杠铃一端固定在身后地面。",
+      "屈髋保持背部平直，双手握住前端靠近杠铃片处。",
+      "屈肘将前端拉向胸腹，再沿弧线受控放下。"
+    ]
+  },
+  {
+    "id": "cable-straight-arm-pulldown",
+    "sourceId": "NEW-U028",
+    "nameZh": "直臂绳索下压",
+    "nameEn": "cable straight-arm pulldown",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "直臂肩伸",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "面向高位滑轮，双手握直杆并略微屈髋。",
+      "肘部保持接近伸直，把直杆沿弧线压向大腿。",
+      "背阔肌控制直杆回到肩上方，不要耸肩。"
+    ]
+  },
+  {
+    "id": "cable-half-kneeling-single-arm-pulldown",
+    "sourceId": "NEW-U029",
+    "nameZh": "半跪单臂绳索下拉",
+    "nameEn": "cable half-kneeling single-arm pulldown",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "main",
+    "movement": "单侧垂直拉",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "面向高位滑轮采用左膝跪地、右脚在前的半跪姿，右手握手柄。",
+      "保持躯干稳定，将右肘向下拉至肋骨旁。",
+      "控制右臂伸向高位，左手只负责平衡，完成后换边。"
+    ]
+  },
+  {
+    "id": "cable-rope-face-pull",
+    "sourceId": "NEW-U030",
+    "nameZh": "绳索面拉",
+    "nameEn": "cable rope face pull",
+    "muscles": [
+      "back",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "水平拉与外旋",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "将滑轮调到面部高度，双手握住绳索两端并后退站稳。",
+      "肘部抬起向两侧拉，让绳索末端靠近耳侧。",
+      "肩胛收拢后缓慢伸臂，保持躯干稳定。"
+    ]
+  },
+  {
+    "id": "band-lat-pulldown",
+    "sourceId": "NEW-U031",
+    "nameZh": "弹力带高位下拉",
+    "nameEn": "band lat pulldown",
+    "muscles": [
+      "back",
+      "arms"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "main",
+    "movement": "弹力带垂直拉",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "将弹力带中点固定在头顶上方，跪姿双手握住两端。",
+      "胸口抬起，双肘向下把带端拉到肩侧。",
+      "控制双臂伸向高位，让背阔肌充分拉长。"
+    ]
+  },
+  {
+    "id": "band-seated-row",
+    "sourceId": "NEW-U032",
+    "nameZh": "坐姿弹力带划船",
+    "nameEn": "band seated row",
+    "muscles": [
+      "back",
+      "arms"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "弹力带水平拉",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "坐直伸腿，将弹力带中段绕过双脚脚掌。",
+      "双手握住两端，把肘部向后拉至身体两侧。",
+      "保持胸口抬起，缓慢伸臂但不要让带子松脱。"
+    ]
+  },
+  {
+    "id": "band-straight-arm-pulldown",
+    "sourceId": "NEW-U033",
+    "nameZh": "弹力带直臂下拉",
+    "nameEn": "band straight-arm pulldown",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "弹力带直臂肩伸",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "将弹力带中点固定在头顶前方，双手握住两端。",
+      "保持手臂接近伸直，把双手压向大腿两侧。",
+      "背阔肌控制双臂回到肩上方，避免耸肩。"
+    ]
+  },
+  {
+    "id": "kettlebell-gorilla-row",
+    "sourceId": "NEW-U034",
+    "nameZh": "双壶铃大猩猩划船",
+    "nameEn": "kettlebell gorilla row",
+    "muscles": [
+      "back",
+      "arms",
+      "core",
+      "legs"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "交替单臂水平拉",
+    "sets": 3,
+    "reps": "每侧 8–10 次",
+    "rest": 60,
+    "minutes": 7,
+    "instructions": [
+      "宽距站立并屈髋，两只壶铃放在双脚之间。",
+      "左手压稳左侧壶铃，右肘向后把右侧壶铃拉向腰侧。",
+      "右侧壶铃落回原位后再换边，背部始终平直。"
+    ]
+  },
+  {
+    "id": "kettlebell-plank-row",
+    "sourceId": "NEW-U035",
+    "nameZh": "壶铃平板支撑划船",
+    "nameEn": "kettlebell plank row",
+    "muscles": [
+      "back",
+      "arms",
+      "core",
+      "shoulders"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "平板抗旋转划船",
+    "sets": 3,
+    "reps": "每侧 8–10 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "右手握壶铃、左手撑地进入宽脚高位平板。",
+      "左手持续支撑，右肘向后将壶铃拉向右侧肋骨。",
+      "控制壶铃回到地面，保持髋部平稳后换边。"
+    ]
+  },
+  {
+    "id": "kettlebell-half-kneeling-row",
+    "sourceId": "NEW-U036",
+    "nameZh": "半跪单臂壶铃划船",
+    "nameEn": "kettlebell half-kneeling row",
+    "muscles": [
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "支撑单臂水平拉",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 45,
+    "minutes": 6,
+    "instructions": [
+      "右膝跪地、左脚踩稳，左前臂轻扶左大腿。",
+      "右手握壶铃自然下垂，右肘向后拉向髋部。",
+      "保持躯干稳定并控制放下，完成后换边。"
+    ]
+  },
+  {
+    "id": "wall-handstand-hold",
+    "sourceId": "NEW-U037",
+    "nameZh": "靠墙倒立支撑",
+    "nameEn": "wall handstand hold",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "倒立垂直支撑",
+    "sets": 3,
+    "reps": "保持 20–30 秒",
+    "rest": 60,
+    "minutes": 5,
+    "instructions": [
+      "背对墙俯身撑地，双脚逐步沿墙向上走。",
+      "手臂伸直并推开地面，让身体接近垂直。",
+      "收紧核心和臀部稳定保持，再缓慢沿墙走下。"
+    ]
+  },
+  {
+    "id": "wall-handstand-shoulder-tap",
+    "sourceId": "NEW-U038",
+    "nameZh": "靠墙倒立触肩",
+    "nameEn": "wall handstand shoulder tap",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "倒立单臂稳定",
+    "sets": 3,
+    "reps": "每侧 6–10 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "面向墙进入靠墙倒立，双手与肩同宽撑地。",
+      "将重心移到左手，右手短暂触碰对侧的左肩。",
+      "右手回到原位后再换边，髋部保持稳定。"
+    ]
+  },
+  {
+    "id": "dumbbell-seated-overhead-press",
+    "sourceId": "NEW-U039",
+    "nameZh": "坐姿哑铃推举",
+    "nameEn": "dumbbell seated overhead press",
+    "muscles": [
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "坐姿垂直推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "坐在有靠背的训练凳上，双手各持哑铃置于肩侧。",
+      "背部贴稳靠背，将哑铃垂直推至头顶。",
+      "手腕保持中立，控制哑铃回到肩部。"
+    ]
+  },
+  {
+    "id": "dumbbell-front-raise",
+    "sourceId": "NEW-U040",
+    "nameZh": "哑铃前平举",
+    "nameEn": "dumbbell front raise",
+    "muscles": [
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "肩前屈",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "自然站立，双手掌心向后持哑铃置于大腿前。",
+      "肘部微屈，将双臂向前抬至肩高。",
+      "避免后仰和耸肩，缓慢放回大腿前。"
+    ]
+  },
+  {
+    "id": "barbell-standing-overhead-press",
+    "sourceId": "NEW-U041",
+    "nameZh": "站姿杠铃推举",
+    "nameEn": "barbell standing overhead press",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "站姿垂直推",
+    "sets": 4,
+    "reps": "6–10 次",
+    "rest": 90,
+    "minutes": 8,
+    "instructions": [
+      "双脚与髋同宽站立，杠铃置于上胸并略宽于肩握杠。",
+      "收紧臀部与核心，将杠铃沿面前垂直推起。",
+      "头部穿过双臂稳定锁定，再控制杠铃回到上胸。"
+    ]
+  },
+  {
+    "id": "barbell-push-press",
+    "sourceId": "NEW-U042",
+    "nameZh": "杠铃借力推举",
+    "nameEn": "barbell push press",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "legs",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "腿驱动垂直推",
+    "sets": 4,
+    "reps": "5–8 次",
+    "rest": 90,
+    "minutes": 8,
+    "instructions": [
+      "杠铃置于上胸，双脚与髋同宽并收紧核心。",
+      "髋膝短促下沉，立即伸腿把力量传给杠铃。",
+      "双臂接力将杠铃推至头顶，稳定后控制下放。"
+    ]
+  },
+  {
+    "id": "cable-y-raise",
+    "sourceId": "NEW-U043",
+    "nameZh": "绳索 Y 字上举",
+    "nameEn": "cable Y-raise",
+    "muscles": [
+      "shoulders",
+      "back"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "斜上肩外展",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "站在双低位滑轮中央，左右手交叉握住对侧手柄。",
+      "肘部保持轻微弯曲，将双臂向斜上方展开成 Y 字。",
+      "肩胛稳定后沿原路径放下，不要耸肩或后仰。"
+    ]
+  },
+  {
+    "id": "cable-front-raise",
+    "sourceId": "NEW-U044",
+    "nameZh": "绳索前平举",
+    "nameEn": "cable front raise",
+    "muscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "绳索肩前屈",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "背对低位滑轮站立，双手略宽于肩握住身前直杆。",
+      "手臂接近伸直，将直杆从大腿前抬至肩高。",
+      "躯干保持直立，控制直杆回到大腿前。"
+    ]
+  },
+  {
+    "id": "band-lateral-raise",
+    "sourceId": "NEW-U045",
+    "nameZh": "弹力带侧平举",
+    "nameEn": "band lateral raise",
+    "muscles": [
+      "shoulders"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "弹力带肩外展",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "双脚踩住弹力带中段，双手分别握住两端。",
+      "肘部微屈，将双臂向身体两侧抬至肩高。",
+      "保持肩膀下沉，缓慢下放并维持带子张力。"
+    ]
+  },
+  {
+    "id": "band-external-rotation",
+    "sourceId": "NEW-U046",
+    "nameZh": "弹力带肩外旋",
+    "nameEn": "band shoulder external rotation",
+    "muscles": [
+      "shoulders",
+      "back"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "肩外旋",
+    "sets": 2,
+    "reps": "12–15 次",
+    "rest": 30,
+    "minutes": 3,
+    "instructions": [
+      "双手掌心向上握住弹力带，肘部弯曲 90 度并贴住腰侧。",
+      "保持肘部位置不动，将双手向外拉开。",
+      "肩后侧发力后缓慢回到起点，始终维持轻微张力。"
+    ]
+  },
+  {
+    "id": "kettlebell-one-arm-press",
+    "sourceId": "NEW-U047",
+    "nameZh": "单臂壶铃推举",
+    "nameEn": "kettlebell one-arm press",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "单臂垂直推",
+    "sets": 3,
+    "reps": "每侧 8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "右手将壶铃架在右肩前，铃体贴住前臂外侧。",
+      "收紧核心并伸直右臂，将壶铃垂直推至头顶。",
+      "稳定锁定后控制回到右肩，左手始终空手。"
+    ]
+  },
+  {
+    "id": "kettlebell-bottoms-up-press",
+    "sourceId": "NEW-U048",
+    "nameZh": "壶铃倒置推举",
+    "nameEn": "kettlebell bottoms-up press",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "不稳定单臂垂直推",
+    "sets": 3,
+    "reps": "每侧 6–8 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "右手握住壶铃把手，让铃体倒置在拳头上方并停在肩前。",
+      "保持手腕竖直，缓慢将倒置壶铃推向头顶。",
+      "稳定后沿原路径降回肩前，完成一侧再换边。"
+    ]
+  },
+  {
+    "id": "pike-push-up",
+    "sourceId": "NEW-M001",
+    "nameZh": "屈体俯卧撑",
+    "nameEn": "pike push-up",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "main",
+    "movement": "自重垂直推",
+    "sets": 3,
+    "reps": "6–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双手撑地并抬高髋部，让身体形成倒 V 形。",
+      "屈肘让头部朝双手前方缓慢下降。",
+      "肩部发力推回起点，保持髋部位置稳定。"
+    ]
+  },
+  {
+    "id": "dumbbell-arnold-press",
+    "sourceId": "NEW-M002",
+    "nameZh": "哑铃阿诺德推举",
+    "nameEn": "dumbbell arnold press",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "旋转垂直推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "坐直握住两只哑铃，掌心朝向面部并置于肩前。",
+      "向外旋转前臂的同时把哑铃推向头顶。",
+      "沿原路径控制回落，避免腰部后仰。"
+    ]
+  },
+  {
+    "id": "barbell-front-raise",
+    "sourceId": "NEW-M003",
+    "nameZh": "杠铃前平举",
+    "nameEn": "barbell front raise",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "肩前屈",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "站直正握杠铃，双手略窄于肩，杠铃贴近大腿前侧。",
+      "手肘微屈，将杠铃抬至接近肩高。",
+      "控制杠铃下降，不要后仰或借力摆动。"
+    ]
+  },
+  {
+    "id": "cable-one-arm-lateral-raise",
+    "sourceId": "NEW-M004",
+    "nameZh": "单臂绳索侧平举",
+    "nameEn": "cable one-arm lateral raise",
+    "muscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "单臂肩外展",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "侧对低位滑轮站立，用远侧手握住单手柄。",
+      "保持肘部微屈，将手柄向侧上方抬至肩高。",
+      "缓慢下放保持张力，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "band-pull-apart",
+    "sourceId": "NEW-M005",
+    "nameZh": "弹力带水平拉开",
+    "nameEn": "band pull-apart",
+    "muscles": [
+      "shoulders",
+      "back"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "肩水平外展",
+    "sets": 2,
+    "reps": "12–20 次",
+    "rest": 30,
+    "minutes": 3,
+    "instructions": [
+      "双手在胸前握住弹力带，手臂接近伸直。",
+      "肩胛向后收拢，将双手水平拉向两侧。",
+      "控制双手回到胸前，始终保持轻微张力。"
+    ]
+  },
+  {
+    "id": "kettlebell-halo",
+    "sourceId": "NEW-M006",
+    "nameZh": "壶铃绕头",
+    "nameEn": "kettlebell halo",
+    "muscles": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "肩环绕",
+    "sets": 2,
+    "reps": "每方向 8–10 圈",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "双手握住一个壶铃的两侧，置于胸前。",
+      "保持躯干稳定，让壶铃贴近头部缓慢绕行。",
+      "完成一圈回到胸前，再换相反方向。"
+    ]
+  },
+  {
+    "id": "bench-dip",
+    "sourceId": "NEW-M007",
+    "nameZh": "凳上臂屈伸",
+    "nameEn": "bench dip",
+    "muscles": [
+      "arms",
+      "shoulders",
+      "chest"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "main",
+    "movement": "自重肘伸",
+    "sets": 3,
+    "reps": "8–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "双手撑在凳沿，臀部离开凳面，双脚踩稳。",
+      "肘部向后弯曲，让身体贴近凳子下降。",
+      "肱三头肌发力伸直手臂，肩膀保持下沉。"
+    ]
+  },
+  {
+    "id": "bodyweight-triceps-extension",
+    "sourceId": "NEW-M008",
+    "nameZh": "自重肱三头肌伸展",
+    "nameEn": "bodyweight triceps extension",
+    "muscles": [
+      "arms",
+      "shoulders",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "斜撑肘伸",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "双手撑在稳固凳沿，身体后移形成倾斜直线。",
+      "固定上臂并屈肘，让前额靠近双手之间。",
+      "肱三头肌发力伸肘，核心收紧保持身体笔直。"
+    ]
+  },
+  {
+    "id": "crab-triceps-dip",
+    "sourceId": "NEW-M009",
+    "nameZh": "反向桌式臂屈伸",
+    "nameEn": "crab triceps dip",
+    "muscles": [
+      "arms",
+      "shoulders",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "finisher",
+    "movement": "地面反向肘伸",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "坐地后把双手放在身后，屈膝并抬起臀部。",
+      "肘部向后弯曲，让臀部靠近地面。",
+      "手掌推地伸直肘部，髋部保持稳定。"
+    ]
+  },
+  {
+    "id": "dumbbell-incline-curl",
+    "sourceId": "NEW-M010",
+    "nameZh": "上斜哑铃弯举",
+    "nameEn": "dumbbell incline curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "后伸位肘屈",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "靠在上斜凳上，双臂自然下垂并掌心朝前。",
+      "上臂保持垂直，将两只哑铃弯举至肩前。",
+      "控制下放到手臂接近伸直，不要抬起肩膀。"
+    ]
+  },
+  {
+    "id": "dumbbell-concentration-curl",
+    "sourceId": "NEW-M011",
+    "nameZh": "哑铃集中弯举",
+    "nameEn": "dumbbell concentration curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "单臂肘屈",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "坐在凳上分开双脚，将工作侧上臂抵住大腿内侧。",
+      "保持肩膀稳定，把哑铃弯举向同侧肩部。",
+      "缓慢伸直手臂，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "dumbbell-triceps-kickback",
+    "sourceId": "NEW-M012",
+    "nameZh": "哑铃肱三头肌后伸",
+    "nameEn": "dumbbell triceps kickback",
+    "muscles": [
+      "arms",
+      "shoulders",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "俯身肘伸",
+    "sets": 3,
+    "reps": "每侧 10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "左手支撑凳面，右手握哑铃并将右上臂贴近躯干。",
+      "固定右上臂，伸直右肘把哑铃送向身后。",
+      "控制前臂回到约 90 度，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "barbell-biceps-curl",
+    "sourceId": "NEW-M013",
+    "nameZh": "杠铃弯举",
+    "nameEn": "barbell biceps curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "barbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "双臂肘屈",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 5,
+    "instructions": [
+      "站直反握杠铃，双手约与肩同宽，肘部贴近身体。",
+      "固定上臂，将杠铃弯举到胸口前。",
+      "控制下放到手臂接近伸直，避免身体后仰。"
+    ]
+  },
+  {
+    "id": "barbell-reverse-curl",
+    "sourceId": "NEW-M014",
+    "nameZh": "杠铃正握弯举",
+    "nameEn": "barbell reverse curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "正握肘屈",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "站直正握杠铃，掌心朝后，手腕保持中立。",
+      "固定上臂，将杠铃弯举到下胸前。",
+      "缓慢下降，避免手腕塌下或身体摆动。"
+    ]
+  },
+  {
+    "id": "barbell-lying-triceps-extension",
+    "sourceId": "NEW-M015",
+    "nameZh": "杠铃仰卧臂屈伸",
+    "nameEn": "barbell lying triceps extension",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "仰卧肘伸",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "仰卧握住轻杠铃，双臂在胸口上方伸直。",
+      "固定上臂并屈肘，让杠铃朝额头后方下降。",
+      "肱三头肌发力伸肘，杠铃回到胸口上方。"
+    ]
+  },
+  {
+    "id": "cable-rope-hammer-curl",
+    "sourceId": "NEW-M016",
+    "nameZh": "绳索锤式弯举",
+    "nameEn": "cable rope hammer curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "绳索中立握肘屈",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "面向低位滑轮，双手中立握住绳索两端。",
+      "肘部贴紧身体，将绳索弯举到肩前。",
+      "控制手柄回落，保持配重片不碰撞。"
+    ]
+  },
+  {
+    "id": "cable-overhead-triceps-extension",
+    "sourceId": "NEW-M017",
+    "nameZh": "绳索过顶臂屈伸",
+    "nameEn": "cable overhead triceps extension",
+    "muscles": [
+      "arms",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "绳索过顶肘伸",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "背对高位滑轮前后站立，双手在头后握住绳索。",
+      "固定上臂朝前上方伸直肘部。",
+      "控制绳索回到头后，躯干不要随阻力摆动。"
+    ]
+  },
+  {
+    "id": "cable-one-arm-biceps-curl",
+    "sourceId": "NEW-M018",
+    "nameZh": "单臂绳索弯举",
+    "nameEn": "cable one-arm biceps curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "单臂绳索肘屈",
+    "sets": 3,
+    "reps": "每侧 10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "面向低位滑轮，右手反握单手柄并站稳。",
+      "右肘贴近身体，将手柄弯举到右肩前。",
+      "缓慢伸直右臂，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "band-triceps-pushdown",
+    "sourceId": "NEW-M019",
+    "nameZh": "弹力带肱三头肌下压",
+    "nameEn": "band triceps pushdown",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "弹力带肘伸",
+    "sets": 3,
+    "reps": "12–20 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "将弹力带固定在头顶上方，双手握住两端。",
+      "肘部贴近身体，把双手向下压至手臂伸直。",
+      "控制回到约 90 度，保持弹力带张力。"
+    ]
+  },
+  {
+    "id": "band-overhead-triceps-extension",
+    "sourceId": "NEW-M020",
+    "nameZh": "弹力带过顶臂屈伸",
+    "nameEn": "band overhead triceps extension",
+    "muscles": [
+      "arms",
+      "shoulders"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "弹力带过顶肘伸",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "一脚踩住弹力带，双手把另一端举到头后。",
+      "保持上臂靠近耳侧，向上伸直双肘。",
+      "缓慢屈肘让双手回到头后，避免肘部外张。"
+    ]
+  },
+  {
+    "id": "band-hammer-curl",
+    "sourceId": "NEW-M021",
+    "nameZh": "弹力带锤式弯举",
+    "nameEn": "band hammer curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "弹力带中立握肘屈",
+    "sets": 2,
+    "reps": "12–15 次",
+    "rest": 30,
+    "minutes": 3,
+    "instructions": [
+      "双脚踩住弹力带，掌心相对握住两端。",
+      "肘部贴紧身体，将双手同步弯举到肩前。",
+      "控制下放，手腕始终保持中立。"
+    ]
+  },
+  {
+    "id": "kettlebell-biceps-curl",
+    "sourceId": "NEW-M022",
+    "nameZh": "双壶铃弯举",
+    "nameEn": "kettlebell biceps curl",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "壶铃肘屈",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 5,
+    "instructions": [
+      "双手各握一只壶铃把手，手臂自然垂在体侧。",
+      "固定肘部，将两只壶铃同步弯举到肩前。",
+      "控制下放，避免壶铃碰撞前臂或借力摆动。"
+    ]
+  },
+  {
+    "id": "kettlebell-close-grip-floor-press",
+    "sourceId": "NEW-M023",
+    "nameZh": "双壶铃窄距地板卧推",
+    "nameEn": "kettlebell close-grip floor press",
+    "muscles": [
+      "arms",
+      "chest",
+      "shoulders"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "窄距水平推",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "仰卧屈膝，双手各持壶铃并让上臂贴近身体。",
+      "保持手腕中立，将两只壶铃垂直推向胸口上方。",
+      "控制下降，直到上臂轻触地面。"
+    ]
+  },
+  {
+    "id": "kettlebell-lying-triceps-extension",
+    "sourceId": "NEW-M024",
+    "nameZh": "壶铃仰卧臂屈伸",
+    "nameEn": "kettlebell lying triceps extension",
+    "muscles": [
+      "arms"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "壶铃仰卧肘伸",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "仰卧双手托住一个壶铃把手两侧，手臂在胸上伸直。",
+      "固定上臂并屈肘，将壶铃缓慢降到头后。",
+      "肱三头肌发力伸直双肘，回到胸口上方。"
+    ]
+  },
+  {
+    "id": "forearm-plank",
+    "sourceId": "NEW-M025",
+    "nameZh": "前臂平板支撑",
+    "nameEn": "forearm plank",
+    "muscles": [
+      "core",
+      "shoulders"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "静态抗伸展",
+    "sets": 3,
+    "reps": "保持 20–45 秒",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "前臂撑地，肘部位于肩膀正下方。",
+      "收紧腹部和臀部，让头、背、髋和脚跟成一直线。",
+      "自然呼吸并保持姿势，避免塌腰或抬臀。"
+    ]
+  },
+  {
+    "id": "side-plank-hip-lift",
+    "sourceId": "NEW-M026",
+    "nameZh": "侧平板髋部升降",
+    "nameEn": "side plank hip lift",
+    "muscles": [
+      "core",
+      "shoulders"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "侧向抗屈曲",
+    "sets": 3,
+    "reps": "每侧 8–12 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "右前臂撑地侧卧，双脚叠放并将身体撑起。",
+      "控制右侧髋部向地面下降但不触地。",
+      "收紧侧腹抬高髋部，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "bird-dog",
+    "sourceId": "NEW-M027",
+    "nameZh": "鸟狗式",
+    "nameEn": "bird dog",
+    "muscles": [
+      "core",
+      "glutes",
+      "back"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "四点跪姿抗旋转",
+    "sets": 2,
+    "reps": "每侧 8–10 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "四点跪姿开始，双手在肩下，双膝在髋下。",
+      "同时伸直右臂和左腿，骨盆保持朝向地面。",
+      "控制回到四点支撑，再换另一侧。"
+    ]
+  },
+  {
+    "id": "dumbbell-side-bend",
+    "sourceId": "NEW-M028",
+    "nameZh": "单手哑铃体侧屈",
+    "nameEn": "dumbbell side bend",
+    "muscles": [
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "负重侧屈",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "站直，右手持一只哑铃，左手轻放在髋部。",
+      "保持髋部朝前，让躯干缓慢向右侧屈。",
+      "左侧腹发力回到直立，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "dumbbell-suitcase-march",
+    "sourceId": "NEW-M029",
+    "nameZh": "单手哑铃提箱踏步",
+    "nameEn": "dumbbell suitcase march",
+    "muscles": [
+      "core",
+      "legs"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "单侧负重抗侧屈",
+    "sets": 3,
+    "reps": "每侧 20–30 步",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "右手像提箱一样握住一只哑铃，身体站直。",
+      "保持躯干不侧倾，左右交替抬膝原地踏步。",
+      "完成时间后换手，始终让肩膀保持水平。"
+    ]
+  },
+  {
+    "id": "dumbbell-weighted-crunch",
+    "sourceId": "NEW-M030",
+    "nameZh": "哑铃负重卷腹",
+    "nameEn": "dumbbell weighted crunch",
+    "muscles": [
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "负重躯干屈曲",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "仰卧屈膝，双手把一只哑铃稳定放在胸前。",
+      "收紧腹部将肩胛抬离地面，腰部保持贴地。",
+      "控制上背回落，不要用手臂甩动哑铃。"
+    ]
+  },
+  {
+    "id": "barbell-rollout",
+    "sourceId": "NEW-M031",
+    "nameZh": "杠铃跪姿滚轮",
+    "nameEn": "barbell rollout",
+    "muscles": [
+      "core",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "动态抗伸展",
+    "sets": 3,
+    "reps": "6–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "跪在地面，双手握住可滚动杠铃，杠铃位于肩下。",
+      "收紧腹部，让杠铃向前滚动并伸展身体。",
+      "保持腰背中立，用核心把杠铃拉回膝前。"
+    ]
+  },
+  {
+    "id": "barbell-landmine-rotation",
+    "sourceId": "NEW-M032",
+    "nameZh": "地雷架杠铃转体",
+    "nameEn": "barbell landmine rotation",
+    "muscles": [
+      "core",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "负重躯干旋转",
+    "sets": 3,
+    "reps": "每侧 8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双手握住地雷架杠铃上端，手臂伸向胸前上方。",
+      "髋部和躯干协调转动，将杠铃弧线降向一侧。",
+      "经过中央转向另一侧，始终保持核心收紧。"
+    ]
+  },
+  {
+    "id": "barbell-front-rack-march",
+    "sourceId": "NEW-M033",
+    "nameZh": "杠铃前架原地踏步",
+    "nameEn": "barbell front rack march",
+    "muscles": [
+      "core",
+      "legs",
+      "shoulders"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "前架负重抗伸展",
+    "sets": 3,
+    "reps": "交替 20–30 步",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "将轻杠铃稳放在肩前架位，肘部指向前方。",
+      "保持躯干直立，左右交替抬膝原地踏步。",
+      "每次脚掌轻稳落地，避免杠铃上下晃动。"
+    ]
+  },
+  {
+    "id": "cable-wood-chop",
+    "sourceId": "NEW-M034",
+    "nameZh": "高位绳索砍木",
+    "nameEn": "cable wood chop",
+    "muscles": [
+      "core",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "高到低旋转",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "侧对高位滑轮站立，双手握住单手柄。",
+      "转动躯干，将手柄从外侧肩上方拉向对侧髋部。",
+      "控制沿斜线回到起点，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "cable-pallof-press",
+    "sourceId": "NEW-M035",
+    "nameZh": "绳索帕洛夫推",
+    "nameEn": "cable pallof press",
+    "muscles": [
+      "core",
+      "arms"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "抗旋转前推",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "侧对胸高滑轮站立，双手把手柄握在胸前。",
+      "收紧核心，将双手从胸前水平推直。",
+      "抵抗绳索旋转力，控制手柄回到胸前。"
+    ]
+  },
+  {
+    "id": "cable-standing-lift",
+    "sourceId": "NEW-M036",
+    "nameZh": "低位绳索斜向上拉",
+    "nameEn": "cable standing lift",
+    "muscles": [
+      "core",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "低到高旋转",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "侧对低位滑轮站立，双手在外侧髋旁握住手柄。",
+      "转动躯干，将手柄斜向上拉到对侧肩上方。",
+      "沿原路径控制下降，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "band-anti-rotation-press",
+    "sourceId": "NEW-M037",
+    "nameZh": "弹力带抗旋转前推",
+    "nameEn": "band anti-rotation press",
+    "muscles": [
+      "core",
+      "arms"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "弹力带抗旋转",
+    "sets": 2,
+    "reps": "每侧 10–12 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "把弹力带固定在胸高，侧对锚点双手握在胸前。",
+      "保持胸口朝前，将双手水平推直。",
+      "抵抗侧向拉力，控制双手回到胸前。"
+    ]
+  },
+  {
+    "id": "band-diagonal-chop",
+    "sourceId": "NEW-M038",
+    "nameZh": "弹力带斜向砍木",
+    "nameEn": "band diagonal chop",
+    "muscles": [
+      "core",
+      "shoulders"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "弹力带高到低旋转",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "将弹力带固定在右侧头顶上方，双手握住另一端。",
+      "转动躯干，把双手斜向拉至左侧髋部。",
+      "控制弹力带回到右肩上方，完成后换边。"
+    ]
+  },
+  {
+    "id": "band-dead-bug",
+    "sourceId": "NEW-M039",
+    "nameZh": "弹力带死虫式",
+    "nameEn": "band dead bug",
+    "muscles": [
+      "core"
+    ],
+    "equipment": "band",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "弹力带抗伸展",
+    "sets": 3,
+    "reps": "每侧 8–10 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "仰卧并将弹力带固定在头顶后方，双手拉住两端。",
+      "双手保持朝上受力，同时伸直右腿。",
+      "腰背贴地收回右腿，再换左腿完成。"
+    ]
+  },
+  {
+    "id": "kettlebell-windmill",
+    "sourceId": "NEW-M040",
+    "nameZh": "壶铃风车",
+    "nameEn": "kettlebell windmill",
+    "muscles": [
+      "core",
+      "shoulders",
+      "glutes"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "过顶负重侧向髋铰链",
+    "sets": 3,
+    "reps": "每侧 6–10 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "右手将一只壶铃稳定举过头顶，双脚略微向左转。",
+      "保持右臂垂直，髋部向右后方推并让左手沿左腿下降。",
+      "眼睛看向壶铃，核心发力回到直立。"
+    ]
+  },
+  {
+    "id": "kettlebell-suitcase-march",
+    "sourceId": "NEW-M041",
+    "nameZh": "单手壶铃提箱踏步",
+    "nameEn": "kettlebell suitcase march",
+    "muscles": [
+      "core",
+      "legs"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "单侧壶铃抗侧屈",
+    "sets": 3,
+    "reps": "每侧 20–30 步",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "右手提一只壶铃站直，左臂自然放松。",
+      "保持肩髋水平，左右交替抬膝原地踏步。",
+      "不要向壶铃侧倾斜，完成后换手。"
+    ]
+  },
+  {
+    "id": "kettlebell-plank-drag",
+    "sourceId": "NEW-M042",
+    "nameZh": "平板支撑壶铃横拉",
+    "nameEn": "kettlebell plank drag",
+    "muscles": [
+      "core",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "平板抗旋转横拉",
+    "sets": 3,
+    "reps": "每侧 6–10 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "从高位平板支撑开始，将一只壶铃放在左手外侧。",
+      "右手从身体下方伸过，抓住壶铃拉到右侧。",
+      "右手重新撑地，换左手向反方向横拉。"
+    ]
+  },
+  {
+    "id": "bodyweight-lateral-lunge",
+    "sourceId": "NEW-M043",
+    "nameZh": "自重侧弓步",
+    "nameEn": "bodyweight lateral lunge",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "侧向弓步",
+    "sets": 2,
+    "reps": "每侧 10–12 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "双脚并立，向右侧迈出宽步并让脚尖朝前。",
+      "右侧髋膝弯曲下蹲，左腿保持伸直。",
+      "右脚踩地推回中央，再换左侧完成。"
+    ]
+  },
+  {
+    "id": "dumbbell-step-up",
+    "sourceId": "NEW-M044",
+    "nameZh": "哑铃登台阶",
+    "nameEn": "dumbbell step-up",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "登阶",
+    "sets": 3,
+    "reps": "每侧 8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双手各持哑铃面对稳固踏台，右脚完整踩上台面。",
+      "右脚发力伸直右腿，将身体带到台面上。",
+      "左脚先控制落地，完成次数后换领先腿。"
+    ]
+  },
+  {
+    "id": "barbell-front-squat",
+    "sourceId": "NEW-M045",
+    "nameZh": "杠铃前蹲",
+    "nameEn": "barbell front squat",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "前架深蹲",
+    "sets": 4,
+    "reps": "6–10 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "将杠铃稳放在肩前，肘部抬高，双脚与肩同宽。",
+      "保持胸口抬起，髋膝同步弯曲下蹲。",
+      "从中足发力站起，杠铃始终位于肩前。"
+    ]
+  },
+  {
+    "id": "cable-reverse-lunge",
+    "sourceId": "NEW-M046",
+    "nameZh": "绳索反向弓步",
+    "nameEn": "cable reverse lunge",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "绳索反向弓步",
+    "sets": 3,
+    "reps": "每侧 8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "面向低位滑轮，双手把单手柄握在胸前。",
+      "右脚向后迈步，双膝弯曲垂直下降。",
+      "左脚发力站起并收回右脚，完成后换边。"
+    ]
+  },
+  {
+    "id": "band-lateral-walk",
+    "sourceId": "NEW-M047",
+    "nameZh": "弹力带侧向走",
+    "nameEn": "band lateral walk",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "侧向髋外展步行",
+    "sets": 2,
+    "reps": "每方向 10–15 步",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "将环形弹力带套在膝盖上方，微屈髋膝站稳。",
+      "保持脚尖朝前，右脚向右迈出小步。",
+      "左脚跟进但不并拢，持续保持弹力带张力。"
+    ]
+  },
+  {
+    "id": "kettlebell-sumo-squat",
+    "sourceId": "NEW-M048",
+    "nameZh": "壶铃相扑深蹲",
+    "nameEn": "kettlebell sumo squat",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "宽距深蹲",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "宽距站立并让脚尖略向外，双手在身前握住一个壶铃。",
+      "保持胸口抬起，髋膝同步弯曲垂直下蹲。",
+      "膝盖朝脚尖方向打开，脚掌踩地站起。"
+    ]
+  },
+  {
+    "id": "bodyweight-squat-calf-raise",
+    "sourceId": "NEW-L001",
+    "nameZh": "自重深蹲提踵",
+    "nameEn": "bodyweight squat to calf raise",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "深蹲与踝跖屈",
+    "sets": 2,
+    "reps": "12–15 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "双脚约与肩同宽，脚尖和膝盖方向一致。",
+      "髋膝同时弯曲下蹲，再用全脚掌发力站起。",
+      "站直后抬高脚跟，短暂停顿并缓慢落下。"
+    ]
+  },
+  {
+    "id": "bodyweight-reverse-lunge",
+    "sourceId": "NEW-L002",
+    "nameZh": "自重后撤弓步",
+    "nameEn": "bodyweight reverse lunge",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "main",
+    "movement": "后撤弓步",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "站直并收紧核心，左脚保持全脚掌踩地。",
+      "右脚向后迈步，垂直下沉至双膝接近直角。",
+      "左脚发力站起并收回右脚，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "bodyweight-wall-sit",
+    "sourceId": "NEW-L003",
+    "nameZh": "靠墙静蹲",
+    "nameEn": "bodyweight wall sit",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "finisher",
+    "movement": "等长深蹲",
+    "sets": 3,
+    "reps": "保持 30–45 秒",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "背部贴墙站立，双脚向前迈出约半步。",
+      "沿墙下滑，直到大腿接近与地面平行。",
+      "双脚全掌踩稳，膝盖朝向脚尖并保持均匀呼吸。"
+    ]
+  },
+  {
+    "id": "dumbbell-bulgarian-split-squat",
+    "sourceId": "NEW-L004",
+    "nameZh": "哑铃保加利亚分腿蹲",
+    "nameEn": "dumbbell Bulgarian split squat",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "后脚抬高单腿蹲",
+    "sets": 3,
+    "reps": "每侧 8–10 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "左脚在前踩稳，右脚脚背放在身后训练凳上。",
+      "双手各持一只哑铃，垂直下沉让左膝顺着脚尖。",
+      "左脚中足发力站起，完成一侧后再换腿。"
+    ]
+  },
+  {
+    "id": "dumbbell-seated-calf-raise",
+    "sourceId": "NEW-L005",
+    "nameZh": "哑铃坐姿提踵",
+    "nameEn": "dumbbell seated calf raise",
+    "muscles": [
+      "legs"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "坐姿踝跖屈",
+    "sets": 3,
+    "reps": "15–20 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "坐在平凳边缘，双脚平行并让小腿保持垂直。",
+      "将一只哑铃横放在双侧大腿靠近膝盖的位置并扶稳。",
+      "前脚掌压地抬高脚跟，顶端停顿后缓慢落下。"
+    ]
+  },
+  {
+    "id": "barbell-reverse-lunge",
+    "sourceId": "NEW-L006",
+    "nameZh": "杠铃后撤弓步",
+    "nameEn": "barbell reverse lunge",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "负重后撤弓步",
+    "sets": 4,
+    "reps": "每侧 6–8 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "将杠铃稳放在上背，左脚全脚掌踩稳。",
+      "右脚向后迈步并垂直下沉，躯干保持稳定。",
+      "左脚发力站起并收回右脚，完成一侧后换腿。"
+    ]
+  },
+  {
+    "id": "barbell-zercher-squat",
+    "sourceId": "NEW-L007",
+    "nameZh": "泽奇深蹲",
+    "nameEn": "barbell Zercher squat",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "前置深蹲",
+    "sets": 4,
+    "reps": "6–10 次",
+    "rest": 90,
+    "minutes": 8,
+    "instructions": [
+      "将杠铃横放在双肘弯内，前臂向上并合拢双手。",
+      "胸口抬起，髋膝同步弯曲下蹲。",
+      "保持杠铃贴住肘弯，用全脚掌发力站起。"
+    ]
+  },
+  {
+    "id": "cable-standing-leg-curl",
+    "sourceId": "NEW-L008",
+    "nameZh": "站姿绳索腿弯举",
+    "nameEn": "cable standing leg curl",
+    "muscles": [
+      "legs"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "站姿膝屈",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "面向低位滑轮站立，将踝带固定在右脚踝并轻扶立柱。",
+      "保持右侧大腿垂直，屈膝把脚跟拉向臀部。",
+      "控制右腿伸直到起点，完成次数后换边。"
+    ]
+  },
+  {
+    "id": "cable-front-squat",
+    "sourceId": "NEW-L009",
+    "nameZh": "绳索前置深蹲",
+    "nameEn": "cable front squat",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "main",
+    "movement": "绳索深蹲",
+    "sets": 3,
+    "reps": "10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "面向低位滑轮，双手将绳索把手固定在胸前。",
+      "保持胸口抬起，髋膝同步弯曲下蹲。",
+      "脚掌踩地站起，双手始终贴近胸口。"
+    ]
+  },
+  {
+    "id": "band-seated-leg-extension",
+    "sourceId": "NEW-L010",
+    "nameZh": "弹力带坐姿腿屈伸",
+    "nameEn": "band seated leg extension",
+    "muscles": [
+      "legs"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "坐姿膝伸",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "坐在凳上，将弹力带一端固定在凳后，另一端套住右脚踝。",
+      "保持右侧大腿贴住凳面，伸膝把小腿向前抬平。",
+      "控制右膝弯曲回到起点，完成次数后换腿。"
+    ]
+  },
+  {
+    "id": "band-lying-leg-curl",
+    "sourceId": "NEW-L011",
+    "nameZh": "弹力带俯卧腿弯举",
+    "nameEn": "band lying leg curl",
+    "muscles": [
+      "legs"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "俯卧膝屈",
+    "sets": 3,
+    "reps": "12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "俯卧在垫上，将弹力带固定在脚后低位并套住双脚踝。",
+      "髋部贴地，屈曲双膝把脚跟拉向臀部。",
+      "保持张力缓慢伸直双腿，不让弹力带突然回弹。"
+    ]
+  },
+  {
+    "id": "kettlebell-single-front-rack-squat",
+    "sourceId": "NEW-L012",
+    "nameZh": "单壶铃前架深蹲",
+    "nameEn": "single kettlebell front rack squat",
+    "muscles": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "偏载前架深蹲",
+    "sets": 3,
+    "reps": "每侧 8–10 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "右手将壶铃固定在右肩前架位，左臂向前保持平衡。",
+      "收紧核心，髋膝同步弯曲并保持躯干直立。",
+      "脚掌踩地站起，完成次数后再换持铃侧。"
+    ]
+  },
+  {
+    "id": "bodyweight-single-leg-glute-bridge",
+    "sourceId": "NEW-L013",
+    "nameZh": "单腿臀桥",
+    "nameEn": "bodyweight single leg glute bridge",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "单腿髋伸",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "仰卧屈左膝并让左脚踩稳，右腿伸直抬起。",
+      "左脚跟发力并夹紧臀部，将髋部抬高。",
+      "保持骨盆水平后控制回落，完成一侧再换腿。"
+    ]
+  },
+  {
+    "id": "bodyweight-frog-pump",
+    "sourceId": "NEW-L014",
+    "nameZh": "青蛙泵",
+    "nameEn": "bodyweight frog pump",
+    "muscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "外展位髋伸",
+    "sets": 3,
+    "reps": "15–25 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "仰卧并让两脚掌相对，双膝向外打开。",
+      "收紧腹部和臀部，将髋部抬离地面。",
+      "顶端夹紧臀部，不要过度挺腰，再缓慢回落。"
+    ]
+  },
+  {
+    "id": "bodyweight-donkey-kick",
+    "sourceId": "NEW-L015",
+    "nameZh": "跪姿后踢腿",
+    "nameEn": "bodyweight quadruped donkey kick",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "四点支撑髋伸",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "四点支撑，双手位于肩下，左膝保持着地。",
+      "右膝维持弯曲，将右脚底向后上方推。",
+      "骨盆保持朝向地面，控制右膝回到髋下。"
+    ]
+  },
+  {
+    "id": "dumbbell-hip-thrust",
+    "sourceId": "NEW-L016",
+    "nameZh": "哑铃髋推",
+    "nameEn": "dumbbell hip thrust",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "凳上负重髋伸",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "上背靠在平凳边缘，双脚踩稳，将一只哑铃横放在髋部。",
+      "双手扶稳哑铃，脚跟发力把髋部推高。",
+      "顶端收住肋骨并夹紧臀部，再控制下降。"
+    ]
+  },
+  {
+    "id": "dumbbell-sumo-squat",
+    "sourceId": "NEW-L017",
+    "nameZh": "哑铃相扑深蹲",
+    "nameEn": "dumbbell sumo squat",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "宽距深蹲",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双脚宽于肩并向外转，双手竖直握住一只哑铃。",
+      "让哑铃垂在双腿之间，髋膝同步弯曲下蹲。",
+      "膝盖顺着脚尖，脚掌发力站起并夹紧臀部。"
+    ]
+  },
+  {
+    "id": "dumbbell-curtsy-lunge",
+    "sourceId": "NEW-L018",
+    "nameZh": "哑铃交叉后撤弓步",
+    "nameEn": "dumbbell curtsy lunge",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "交叉后撤弓步",
+    "sets": 3,
+    "reps": "每侧 10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双手各持一只哑铃，左脚保持朝前踩稳。",
+      "右脚向左脚后外侧交叉后撤并屈膝下沉。",
+      "左侧臀部发力站起并收回右脚，完成一侧后换边。"
+    ]
+  },
+  {
+    "id": "barbell-hip-thrust",
+    "sourceId": "NEW-L019",
+    "nameZh": "杠铃髋推",
+    "nameEn": "barbell hip thrust",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "凳上杠铃髋伸",
+    "sets": 4,
+    "reps": "8–12 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "上背靠在平凳边缘，将带护垫的杠铃横放在髋部。",
+      "双手稳住杠铃，脚跟发力将髋部推高。",
+      "顶端夹紧臀部并保持下巴微收，再控制回落。"
+    ]
+  },
+  {
+    "id": "barbell-sumo-deadlift",
+    "sourceId": "NEW-L020",
+    "nameZh": "杠铃相扑硬拉",
+    "nameEn": "barbell sumo deadlift",
+    "muscles": [
+      "glutes",
+      "legs",
+      "back",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "宽站距髋膝伸",
+    "sets": 4,
+    "reps": "5–8 次",
+    "rest": 120,
+    "minutes": 10,
+    "instructions": [
+      "双脚宽站并让脚尖外转，双手在膝盖内侧握杠。",
+      "挺胸收紧核心，从地面同时伸膝伸髋拉起杠铃。",
+      "站直夹臀后，沿贴近身体的路径控制放回地面。"
+    ]
+  },
+  {
+    "id": "barbell-good-morning",
+    "sourceId": "NEW-L021",
+    "nameZh": "杠铃早安式",
+    "nameEn": "barbell good morning",
+    "muscles": [
+      "glutes",
+      "legs",
+      "back",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "负重髋铰链",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "将杠铃稳放上背，双脚与髋同宽，膝盖微屈。",
+      "保持脊柱中立并向后推髋，让躯干向前倾。",
+      "大腿后侧拉伸后收紧臀部，伸髋回到站姿。"
+    ]
+  },
+  {
+    "id": "cable-pull-through",
+    "sourceId": "NEW-L022",
+    "nameZh": "绳索胯下拉",
+    "nameEn": "cable pull through",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "main",
+    "movement": "绳索髋铰链",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "背对低位滑轮站立，双手从胯下握住绳索把手。",
+      "膝盖微屈并向后推髋，让绳索穿过双腿之间。",
+      "夹紧臀部伸髋站直，双手自然移动到身体前方。"
+    ]
+  },
+  {
+    "id": "cable-standing-hip-abduction",
+    "sourceId": "NEW-L023",
+    "nameZh": "站姿绳索髋外展",
+    "nameEn": "cable standing hip abduction",
+    "muscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "髋外展",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "左侧靠近低位滑轮站立，将踝带固定在右脚踝。",
+      "左手轻扶立柱，保持右膝伸直并把右腿向外侧抬。",
+      "躯干保持直立，控制右腿回到身体旁。"
+    ]
+  },
+  {
+    "id": "cable-standing-hip-extension",
+    "sourceId": "NEW-L024",
+    "nameZh": "站姿绳索后踢腿",
+    "nameEn": "cable standing hip extension",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "站姿髋伸",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "面向低位滑轮站立，将踝带固定在右脚踝并双手轻扶立柱。",
+      "保持右膝接近伸直，将右腿从髋部向后抬。",
+      "骨盆保持朝前，控制右脚回到左脚旁。"
+    ]
+  },
+  {
+    "id": "band-clamshell",
+    "sourceId": "NEW-L025",
+    "nameZh": "弹力带蚌式开合",
+    "nameEn": "band clamshell",
+    "muscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "侧卧髋外旋",
+    "sets": 3,
+    "reps": "每侧 15–20 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "右侧卧并屈髋屈膝，将环形弹力带套在双膝上方。",
+      "双脚跟保持相贴，左膝向上打开。",
+      "骨盆不要向后翻，控制左膝合回右膝。"
+    ]
+  },
+  {
+    "id": "band-donkey-kick",
+    "sourceId": "NEW-L026",
+    "nameZh": "弹力带跪姿后踢腿",
+    "nameEn": "band donkey kick",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "accessory",
+    "movement": "阻力髋伸",
+    "sets": 3,
+    "reps": "每侧 12–15 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "四点支撑，将环形弹力带套在右脚掌和左脚踝之间。",
+      "保持右膝弯曲，右脚向后上方推开弹力带。",
+      "收紧核心并控制右膝回到髋部下方。"
+    ]
+  },
+  {
+    "id": "band-monster-walk",
+    "sourceId": "NEW-L027",
+    "nameZh": "弹力带怪兽走",
+    "nameEn": "band monster walk",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "finisher",
+    "movement": "斜向抗阻行走",
+    "sets": 3,
+    "reps": "向前后各 10 步",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "将环形弹力带套在双脚踝上方，屈髋屈膝保持半蹲。",
+      "右脚向右前方斜迈，再让左脚跟进但不完全并拢。",
+      "持续保持膝盖向外和弹力带张力，再反向退回。"
+    ]
+  },
+  {
+    "id": "kettlebell-sumo-deadlift",
+    "sourceId": "NEW-L028",
+    "nameZh": "壶铃相扑硬拉",
+    "nameEn": "kettlebell sumo deadlift",
+    "muscles": [
+      "glutes",
+      "legs",
+      "back",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "宽站距髋膝伸",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双脚宽于肩并让脚尖外转，壶铃置于双脚之间。",
+      "髋膝弯曲并用双手握住壶铃把手，背部保持中立。",
+      "脚掌发力站直夹臀，再沿原路径把壶铃放回地面。"
+    ]
+  },
+  {
+    "id": "kettlebell-single-leg-romanian-deadlift",
+    "sourceId": "NEW-L029",
+    "nameZh": "单腿壶铃罗马尼亚硬拉",
+    "nameEn": "kettlebell single leg Romanian deadlift",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core",
+      "back"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "单腿髋铰链",
+    "sets": 3,
+    "reps": "每侧 8–10 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "左脚单腿站稳，右手握壶铃自然垂在身前。",
+      "左膝微屈并向后推髋，同时让右腿向后伸展。",
+      "保持骨盆水平，左侧臀部发力回到直立。"
+    ]
+  },
+  {
+    "id": "kettlebell-side-lunge",
+    "sourceId": "NEW-L030",
+    "nameZh": "壶铃侧弓步",
+    "nameEn": "kettlebell side lunge",
+    "muscles": [
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "accessory",
+    "movement": "负重侧向弓步",
+    "sets": 3,
+    "reps": "每侧 8–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双手在胸前抱住一只壶铃，双脚并立。",
+      "右脚向右侧迈出，屈右膝并向后坐髋，左腿保持伸直。",
+      "右脚发力推回并脚站立，完成一侧后换边。"
+    ]
+  },
+  {
+    "id": "jumping-jack",
+    "sourceId": "NEW-L031",
+    "nameZh": "开合跳",
+    "nameEn": "jumping jack",
+    "muscles": [
+      "full",
+      "legs",
+      "shoulders",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "全身开合跳",
+    "sets": 2,
+    "reps": "30–45 秒",
+    "rest": 30,
+    "minutes": 3,
+    "instructions": [
+      "双脚并拢站立，双臂自然放在身体两侧。",
+      "轻跳让双脚向外分开，同时双臂从两侧举过头顶。",
+      "再次轻跳并拢双脚，双臂同步回到身体两侧。"
+    ]
+  },
+  {
+    "id": "inchworm-walkout",
+    "sourceId": "NEW-L032",
+    "nameZh": "毛毛虫爬行",
+    "nameEn": "inchworm walkout",
+    "muscles": [
+      "full",
+      "core",
+      "shoulders",
+      "legs"
+    ],
+    "equipment": "bodyweight",
+    "level": "beginner",
+    "role": "warmup",
+    "movement": "站姿走手成平板",
+    "sets": 2,
+    "reps": "6–8 次",
+    "rest": 30,
+    "minutes": 4,
+    "instructions": [
+      "站立后屈髋，将双手放到脚前地面。",
+      "双脚保持原位，双手小步向前爬到高位平板。",
+      "双手再向脚部爬回，伸髋回到站姿。"
+    ]
+  },
+  {
+    "id": "skater-jump",
+    "sourceId": "NEW-L033",
+    "nameZh": "滑冰跳",
+    "nameEn": "skater jump",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "bodyweight",
+    "level": "intermediate",
+    "role": "finisher",
+    "movement": "侧向单腿跳",
+    "sets": 3,
+    "reps": "每侧 12–16 次",
+    "rest": 45,
+    "minutes": 5,
+    "instructions": [
+      "左脚单腿站稳，右腿轻放在左腿后方。",
+      "左脚向右侧蹬地起跳，右脚落地并屈膝缓冲。",
+      "稳定后从右脚向左侧跳回，双臂自然摆动保持平衡。"
+    ]
+  },
+  {
+    "id": "dumbbell-thruster",
+    "sourceId": "NEW-L034",
+    "nameZh": "哑铃推蹲",
+    "nameEn": "dumbbell thruster",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "深蹲接推举",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 7,
+    "instructions": [
+      "双手各持一只哑铃并固定在肩部两侧。",
+      "保持胸口抬起，下蹲至舒适深度。",
+      "脚掌发力站起并顺势把哑铃推过头顶，再回到肩部。"
+    ]
+  },
+  {
+    "id": "dumbbell-man-maker",
+    "sourceId": "NEW-L035",
+    "nameZh": "哑铃复合俯卧撑划船推举",
+    "nameEn": "dumbbell man maker",
+    "muscles": [
+      "full",
+      "chest",
+      "back",
+      "shoulders",
+      "arms",
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "俯卧撑、划船与推蹲",
+    "sets": 3,
+    "reps": "4–6 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "双手各握一只哑铃撑地进入高位平板，完成一次稳定俯卧撑。",
+      "保持骨盆水平，先用右手划船再用左手划船，每次都把哑铃放回原位。",
+      "双脚收向哑铃，将双铃翻到肩前并从深蹲站起推过头顶。"
+    ]
+  },
+  {
+    "id": "dumbbell-squat-clean",
+    "sourceId": "NEW-L036",
+    "nameZh": "双哑铃深蹲翻举",
+    "nameEn": "double dumbbell squat clean",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "dumbbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "髋爆发翻举接深蹲",
+    "sets": 4,
+    "reps": "5–8 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "双手各持一只哑铃在大腿外侧，屈髋屈膝蓄力。",
+      "快速伸髋并耸肩，将哑铃翻到双肩前。",
+      "屈膝接铃进入深蹲，再站直并把哑铃控制放回。"
+    ]
+  },
+  {
+    "id": "barbell-conventional-deadlift",
+    "sourceId": "NEW-L037",
+    "nameZh": "杠铃传统硬拉",
+    "nameEn": "barbell conventional deadlift",
+    "muscles": [
+      "full",
+      "back",
+      "glutes",
+      "legs",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "地面髋膝伸",
+    "sets": 4,
+    "reps": "5–8 次",
+    "rest": 120,
+    "minutes": 10,
+    "instructions": [
+      "双脚约与髋同宽，杠铃贴近小腿，双手在膝外握杠。",
+      "收紧背部和核心，脚掌蹬地让髋膝同步伸展。",
+      "站直夹臀后沿腿部控制杠铃回到地面。"
+    ]
+  },
+  {
+    "id": "barbell-thruster",
+    "sourceId": "NEW-L038",
+    "nameZh": "杠铃推蹲",
+    "nameEn": "barbell thruster",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "前蹲接推举",
+    "sets": 4,
+    "reps": "6–10 次",
+    "rest": 90,
+    "minutes": 9,
+    "instructions": [
+      "将杠铃稳放在肩前架位，肘部略向前。",
+      "保持胸口抬起完成一次前蹲。",
+      "从深蹲底部快速站起并顺势把杠铃推过头顶。"
+    ]
+  },
+  {
+    "id": "barbell-hang-power-clean",
+    "sourceId": "NEW-L039",
+    "nameZh": "杠铃悬垂高翻",
+    "nameEn": "barbell hang power clean",
+    "muscles": [
+      "full",
+      "glutes",
+      "legs",
+      "back",
+      "shoulders",
+      "arms"
+    ],
+    "equipment": "barbell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "悬垂髋爆发翻举",
+    "sets": 4,
+    "reps": "4–6 次",
+    "rest": 120,
+    "minutes": 10,
+    "instructions": [
+      "站立握杠，让杠铃贴近大腿，膝盖微屈并向后推髋。",
+      "快速伸髋伸膝，让杠铃贴身向上加速。",
+      "迅速转肘在肩前接杠，屈膝缓冲后站直。"
+    ]
+  },
+  {
+    "id": "cable-squat-to-row",
+    "sourceId": "NEW-L040",
+    "nameZh": "绳索深蹲划船",
+    "nameEn": "cable squat to row",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "beginner",
+    "role": "main",
+    "movement": "深蹲接水平拉",
+    "sets": 3,
+    "reps": "10–12 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "面向低位滑轮双手握住绳索把手，手臂伸直。",
+      "保持胸口抬起下蹲，绳索持续受力。",
+      "站起时将把手拉向腹部，肩胛收拢后再伸臂下蹲。"
+    ]
+  },
+  {
+    "id": "cable-deadlift-to-row",
+    "sourceId": "NEW-L041",
+    "nameZh": "绳索硬拉划船",
+    "nameEn": "cable deadlift to row",
+    "muscles": [
+      "full",
+      "glutes",
+      "legs",
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "髋铰链接划船",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "面向低位滑轮，双手伸直握横杆并向后推髋。",
+      "伸髋站直，让横杆沿腿部上移。",
+      "站稳后屈肘把横杆拉向下腹，再伸臂并后推髋。"
+    ]
+  },
+  {
+    "id": "cable-clean-and-press",
+    "sourceId": "NEW-L042",
+    "nameZh": "单臂绳索翻举推举",
+    "nameEn": "single arm cable clean and press",
+    "muscles": [
+      "full",
+      "glutes",
+      "legs",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "cable",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "单臂翻举接推举",
+    "sets": 3,
+    "reps": "每侧 6–8 次",
+    "rest": 75,
+    "minutes": 8,
+    "instructions": [
+      "面向低位滑轮，右手握单柄并屈髋屈膝蓄力。",
+      "快速伸髋把右手柄翻到右肩前。",
+      "站稳后将右手柄推过头顶，再控制回到低位。"
+    ]
+  },
+  {
+    "id": "band-thruster",
+    "sourceId": "NEW-L043",
+    "nameZh": "弹力带推蹲",
+    "nameEn": "band thruster",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "main",
+    "movement": "抗阻深蹲接推举",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "双脚踩住弹力带中段，两手将两端固定在肩部。",
+      "保持手和脚位置，下蹲至舒适深度。",
+      "脚掌发力站起并顺势把双手推过头顶，再回到肩部。"
+    ]
+  },
+  {
+    "id": "band-squat-to-row",
+    "sourceId": "NEW-L044",
+    "nameZh": "弹力带深蹲划船",
+    "nameEn": "band squat to row",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "back",
+      "arms",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "beginner",
+    "role": "main",
+    "movement": "抗阻深蹲接水平拉",
+    "sets": 3,
+    "reps": "10–15 次",
+    "rest": 60,
+    "minutes": 6,
+    "instructions": [
+      "面向胸口高度固定点，双手握弹力带两端并向后站出张力。",
+      "双臂伸直完成深蹲，膝盖顺着脚尖。",
+      "站起后双肘向后拉，让双手靠近肋部，再伸臂下蹲。"
+    ]
+  },
+  {
+    "id": "band-clean-and-press",
+    "sourceId": "NEW-L045",
+    "nameZh": "弹力带翻举推举",
+    "nameEn": "band clean and press",
+    "muscles": [
+      "full",
+      "glutes",
+      "legs",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "band",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "抗阻翻举接推举",
+    "sets": 3,
+    "reps": "8–10 次",
+    "rest": 75,
+    "minutes": 7,
+    "instructions": [
+      "双脚踩住弹力带中段，双手在大腿前握住两端。",
+      "伸髋并屈肘，把双手翻到肩部前方。",
+      "收紧核心将双手推过头顶，再依次回到肩部和大腿前。"
+    ]
+  },
+  {
+    "id": "kettlebell-thruster",
+    "sourceId": "NEW-L046",
+    "nameZh": "壶铃高脚杯推蹲",
+    "nameEn": "kettlebell goblet thruster",
+    "muscles": [
+      "full",
+      "legs",
+      "glutes",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "beginner",
+    "role": "main",
+    "movement": "高脚杯深蹲接推举",
+    "sets": 3,
+    "reps": "8–12 次",
+    "rest": 60,
+    "minutes": 7,
+    "instructions": [
+      "双手握住一只壶铃两侧并贴近胸口。",
+      "保持壶铃稳定，髋膝同步弯曲完成深蹲。",
+      "站起时顺势把壶铃推过头顶，再控制回到胸前。"
+    ]
+  },
+  {
+    "id": "kettlebell-high-pull",
+    "sourceId": "NEW-L047",
+    "nameZh": "壶铃高拉",
+    "nameEn": "kettlebell high pull",
+    "muscles": [
+      "full",
+      "glutes",
+      "legs",
+      "back",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "finisher",
+    "movement": "髋爆发高拉",
+    "sets": 4,
+    "reps": "10–15 次",
+    "rest": 45,
+    "minutes": 7,
+    "instructions": [
+      "双手握住一只壶铃，屈髋让壶铃摆到双腿之间。",
+      "快速伸髋带动壶铃上升，双肘向外上方拉。",
+      "将壶铃拉到胸口高度后伸臂，让其顺势回到髋铰链。"
+    ]
+  },
+  {
+    "id": "kettlebell-snatch",
+    "sourceId": "NEW-L048",
+    "nameZh": "单臂壶铃抓举",
+    "nameEn": "single arm kettlebell snatch",
+    "muscles": [
+      "full",
+      "glutes",
+      "legs",
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": "kettlebell",
+    "level": "intermediate",
+    "role": "main",
+    "movement": "单臂髋爆发抓举",
+    "sets": 3,
+    "reps": "每侧 6–10 次",
+    "rest": 75,
+    "minutes": 8,
+    "instructions": [
+      "右手握壶铃，屈髋让壶铃摆到双腿之间。",
+      "快速伸髋并让右肘引导壶铃贴近身体上升。",
+      "右手穿过把手并在头顶锁定，控制回落后再换边。"
+    ]
+  }
+]

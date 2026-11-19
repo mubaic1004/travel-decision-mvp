@@ -1404,7 +1404,7 @@ function WorkoutScreens() {
           <strong>练哪儿</strong> · 选个部位，马上开练。
         </p>
         <span>
-          精选 48 个动作 · {EXERCISE_DEMOS.length} 个 AI 辅助原创动作动画 · 数据源
+          精选 {EXERCISE_DEMOS.length} 个动作 · 每个都有关键姿势分解 · 基础元数据参考
           exercises-dataset
         </span>
       </footer>
