@@ -123,6 +123,23 @@ export function Home() {
             <p className="text-sm font-normal leading-relaxed text-white/45">
               业余时间做些小工具和小想法。Built slowly, between Shanghai &amp; San Francisco.
             </p>
+            <div className="mt-7 flex flex-wrap items-center gap-x-4 gap-y-2">
+              <a
+                href="https://game.chenmubai.cn/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="零号车 · 在线试玩（新窗口打开，需电脑键鼠）"
+                className="group inline-flex min-h-12 items-center gap-3 rounded-full border border-white/20 bg-white/5 px-5 text-sm tracking-wider text-white transition-colors hover:border-cyan-200/60 hover:bg-cyan-200/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-200"
+              >
+                <svg aria-hidden="true" viewBox="0 0 62 36" className="w-7">
+                  <path fill="#61f5ff" fillRule="evenodd" d="M17 1H60L44 35H1ZM24 9L15 27H37L46 9Z" />
+                  <path fill="currentColor" d="M52 1H43L28 35H17Z" />
+                </svg>
+                零号车 · 在线试玩
+                <span aria-hidden="true" className="text-cyan-200 motion-safe:transition-transform motion-safe:group-hover:-translate-y-0.5 motion-safe:group-hover:translate-x-0.5">↗</span>
+              </a>
+              <span className="text-xs tracking-wider text-white/60">需电脑键鼠</span>
+            </div>
           </motion.header>
 
           <div className="flex-1" />
