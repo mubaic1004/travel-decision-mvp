@@ -18,7 +18,7 @@ export function StatsSection() {
     <section className="border-t border-white/10 py-20 sm:py-28">
       <div className="mb-12 flex items-baseline justify-between text-[11px] uppercase tracking-[0.28em] text-white/40 sm:mb-16">
         <span>数字 / BY THE NUMBERS</span>
-        <span className="text-white/25">03</span>
+        <span className="text-white/25">04</span>
       </div>
 
       <div className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-4">

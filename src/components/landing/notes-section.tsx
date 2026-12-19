@@ -17,7 +17,7 @@ export function NotesSection() {
     <section className="border-t border-white/10 py-20 sm:py-28" id="notes">
       <div className="mb-12 flex items-baseline justify-between text-[11px] uppercase tracking-[0.28em] text-white/40 sm:mb-16">
         <span>想法 / NOTES</span>
-        <span className="text-white/25">04</span>
+        <span className="text-white/25">05</span>
       </div>
 
       <div className="space-y-10">
