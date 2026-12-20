@@ -62,7 +62,7 @@ const games: Project[] = [
   {
     id: "01",
     title: "零号车",
-    subtitle: "驾驶悬浮飞车穿越五座城，甩开追兵，冲过北境光门。需电脑键鼠。",
+    subtitle: "选一辆飞车，从五座城中任选一座起飞，甩开追兵，冲过北境光门。支持电脑键鼠或手柄。",
     href: "https://game.chenmubai.cn/zerodrive",
     year: "2026",
     status: "ONLINE",
